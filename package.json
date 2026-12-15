@@ -1,0 +1,13 @@
+{
+  "name": "program-match-survey",
+  "private": true,
+  "type": "module",
+  "description": "A-or-B program match survey, served as a static site from the docs folder.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "set-code": "node scripts/set-code.mjs",
+    "test": "node --test",
+    "serve": "python3 -m http.server 8080 --directory docs"
+  },
+  "engines": { "node": ">=20" }
+}

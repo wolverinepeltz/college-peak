@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Match Survey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p id="brand" class="brand" hidden></p>
+      <h1 id="title">Match Survey</h1>
+    </header>
+
+    <!-- 1. Access code -->
+    <section id="screen-code" class="card">
+      <form id="code-form" novalidate>
+        <label for="code-input">Enter the access code your advisor gave you</label>
+        <input id="code-input" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+        <p id="code-error" class="error" role="alert" hidden></p>
+        <button type="submit" class="primary">Start</button>
+      </form>
+    </section>
+
+    <!-- 2. Questions, one at a time -->
+    <section id="screen-questions" class="card" hidden>
+      <p id="intro" class="intro"></p>
+      <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+      <p id="progress-text" class="muted"></p>
+      <h2 id="q-title"></h2>
+      <p id="q-prompt" class="prompt"></p>
+      <div class="choices">
+        <button type="button" id="choice-A" class="choice" data-pick="A"><span class="tag">A</span><span class="text"></span></button>
+        <button type="button" id="choice-B" class="choice" data-pick="B"><span class="tag">B</span><span class="text"></span></button>
+      </div>
+      <button type="button" id="back" class="link">Back</button>
+    </section>
+
+    <!-- 3. Email -->
+    <section id="screen-email" class="card" hidden>
+      <form id="email-form" novalidate>
+        <h2>Almost done</h2>
+        <label for="email-input">Your email</label>
+        <input id="email-input" type="email" autocomplete="email" required>
+        <p id="email-error" class="error" role="alert" hidden></p>
+        <button type="submit" class="primary">See my results</button>
+        <button type="button" id="email-back" class="link">Back</button>
+      </form>
+    </section>
+
+    <!-- 4. Results -->
+    <section id="screen-results" class="card" hidden>
+      <h2>Your best matches</h2>
+      <p class="muted">Each score is the share of that match's possible points your answers earned.</p>
+      <ol id="results" class="results"></ol>
+      <div class="actions">
+        <a id="send" class="primary button" href="#">Send my results to my advisor</a>
+        <button type="button" id="copy" class="secondary">Copy my results</button>
+      </div>
+      <p id="send-note" class="muted"></p>
+      <p id="copy-note" class="muted" role="status"></p>
+      <button type="button" id="restart" class="link">Start over</button>
+    </section>
+
+    <p id="load-error" class="error" role="alert" hidden></p>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

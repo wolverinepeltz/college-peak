@@ -1,0 +1,72 @@
+{
+  "title": "Example Match Survey",
+  "brand": "College Peak Advisors",
+  "intro": "Copy this file to start a new survey. Two short questions. Pick the option that sounds more like you.",
+  "advisorEmail": "chris@collegepeak.net",
+  "accessCodeHash": "0be0ffcabe555f9c1a9d9bdd479fc3f3a72d3c5577b79091104d41ad42cfd315",
+  "scoring": {
+    "minimumMaxPoints": 4,
+    "showTop": 3,
+    "reasonsPerMatch": 2
+  },
+  "offerings": [
+    {
+      "code": "STATE-ENG",
+      "name": "State University BS Engineering",
+      "note": "Large public school, co-op program",
+      "active": true
+    },
+    {
+      "code": "TECH-CS",
+      "name": "Tech Institute BS Computer Science",
+      "active": true
+    },
+    {
+      "code": "ARTS-DES",
+      "name": "Arts College BFA Design",
+      "active": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "title": "Building",
+      "prompt": "Which would you rather spend an afternoon on?",
+      "A": {
+        "text": "Building something you can hold, like a bridge model or a robot.",
+        "reason": "hands-on building",
+        "points": {
+          "STATE-ENG": 2,
+          "TECH-CS": 1
+        }
+      },
+      "B": {
+        "text": "Sketching ideas until one of them looks just right.",
+        "reason": "visual design work",
+        "points": {
+          "ARTS-DES": 2
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "title": "Campus",
+      "prompt": "Which campus sounds better?",
+      "A": {
+        "text": "A big school with lots of clubs and sports.",
+        "reason": "a large campus",
+        "points": {
+          "STATE-ENG": 2
+        }
+      },
+      "B": {
+        "text": "A small school where professors know your name.",
+        "reason": "a small campus",
+        "points": {
+          "TECH-CS": 1,
+          "ARTS-DES": 2
+        }
+      }
+    }
+  ]
+}

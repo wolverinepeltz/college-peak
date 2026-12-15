@@ -1,0 +1,548 @@
+{
+  "title": "Program Match Survey",
+  "brand": "College Peak Advisors",
+  "intro": "Twelve quick questions. For each one, pick the option that sounds more like you. There are no wrong answers. When you finish, you will see the programs that match you best and can send your results to your advisor.",
+  "advisorEmail": "chris@collegepeak.net",
+  "accessCodeHash": "6358d9b37d27cb28bd52f270183844ba1625cb264a8e28de80a0e41157af3ccd",
+  "scoring": {
+    "minimumMaxPoints": 10,
+    "showTop": 8,
+    "reasonsPerMatch": 3
+  },
+  "offerings": [
+    {
+      "code": "TUF",
+      "name": "Tufts MS Pharmacology and Drug Development",
+      "active": true
+    },
+    {
+      "code": "JHU-CMM",
+      "name": "Johns Hopkins MS Cellular and Molecular Medicine",
+      "active": true
+    },
+    {
+      "code": "TEM-DD",
+      "name": "Temple MS Drug Discovery",
+      "active": true
+    },
+    {
+      "code": "SIN",
+      "name": "Mount Sinai MS Biomedical Sciences",
+      "active": true
+    },
+    {
+      "code": "CWRU-BIOCHEM",
+      "name": "Case Western MS Biochemistry",
+      "active": true
+    },
+    {
+      "code": "NYU-CHEM",
+      "name": "NYU MS Chemistry",
+      "active": true
+    },
+    {
+      "code": "TEM-DDEL",
+      "name": "Temple MS Drug Delivery",
+      "active": true
+    },
+    {
+      "code": "DRX-DDD",
+      "name": "Drexel MS Drug Discovery and Development",
+      "active": true
+    },
+    {
+      "code": "NEU-PBS",
+      "name": "Northeastern MS Pharmaceutical and Biomedical Sciences",
+      "active": true
+    },
+    {
+      "code": "GU-PHARM",
+      "name": "Georgetown MS Pharmacology",
+      "active": true
+    },
+    {
+      "code": "PENN",
+      "name": "Penn Master of Biotechnology",
+      "active": true
+    },
+    {
+      "code": "RUT-PS",
+      "name": "Rutgers MS Pharmaceutical Science",
+      "active": true
+    },
+    {
+      "code": "BU-PHARM",
+      "name": "BU MS Pharmacology",
+      "active": true
+    },
+    {
+      "code": "GU-BIO",
+      "name": "Georgetown MS Biotechnology",
+      "active": true
+    },
+    {
+      "code": "BU-MCBB",
+      "name": "BU MS Molecular Biology, Cell Biology and Biochemistry",
+      "active": true
+    },
+    {
+      "code": "UML-PHARM",
+      "name": "UMass Lowell MS Pharmaceutical Sciences",
+      "active": true
+    },
+    {
+      "code": "BRA",
+      "name": "Brandeis MS Biotechnology",
+      "active": true
+    },
+    {
+      "code": "SYR",
+      "name": "Syracuse MS Biotechnology",
+      "active": true
+    },
+    {
+      "code": "NYU-BIO",
+      "name": "NYU MS Biology",
+      "active": true
+    },
+    {
+      "code": "COL",
+      "name": "Columbia MA Biotechnology",
+      "active": true
+    },
+    {
+      "code": "DRX-BIO",
+      "name": "Drexel MS Biotechnology",
+      "active": true
+    },
+    {
+      "code": "RUT-MBS",
+      "name": "Rutgers MBS Drug Discovery and Development",
+      "active": true
+    },
+    {
+      "code": "NEU-BIO",
+      "name": "Northeastern MS Biotechnology",
+      "active": true
+    },
+    {
+      "code": "CWRU-TPS",
+      "name": "Case Western MS Translational Pharmaceutical Science",
+      "active": true
+    },
+    {
+      "code": "UML-BIO",
+      "name": "UMass Lowell MS Biological Sciences, Biotech option",
+      "active": true
+    },
+    {
+      "code": "TEM-PSM",
+      "name": "Temple PSM Biotechnology",
+      "active": true
+    },
+    {
+      "code": "FOR-BE",
+      "name": "Fordham MS Biotechnology Enterprise",
+      "active": true
+    },
+    {
+      "code": "JHU-AAP",
+      "name": "Johns Hopkins MS Biotechnology (AAP, part-time)",
+      "active": true
+    },
+    {
+      "code": "FOR-BIO",
+      "name": "Fordham MS Biological Sciences",
+      "active": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "title": "Lab time",
+      "prompt": "Which would you rather spend most of your lab time on?",
+      "A": {
+        "text": "One semester-long project in a faculty lab, where you own an experiment from design to results and write it up as a thesis.",
+        "reason": "a thesis project in a faculty lab",
+        "points": {
+          "TUF": 2,
+          "JHU-CMM": 2,
+          "TEM-DD": 2,
+          "SIN": 2,
+          "CWRU-BIOCHEM": 1,
+          "NYU-CHEM": 1,
+          "TEM-DDEL": 2,
+          "GU-PHARM": 2,
+          "RUT-PS": 2,
+          "BU-PHARM": 2,
+          "BU-MCBB": 1,
+          "NYU-BIO": 1
+        }
+      },
+      "B": {
+        "text": "Several lab courses that teach a wide set of techniques, then putting them to use in an internship or co-op.",
+        "reason": "broad lab training plus an internship or co-op",
+        "points": {
+          "NEU-PBS": 1,
+          "PENN": 1,
+          "GU-BIO": 2,
+          "UML-PHARM": 1,
+          "BRA": 1,
+          "SYR": 2,
+          "COL": 2,
+          "DRX-BIO": 2,
+          "NEU-BIO": 2,
+          "CWRU-TPS": 1,
+          "UML-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "title": "Molecules or cells",
+      "prompt": "Which afternoon sounds more fun?",
+      "A": {
+        "text": "Testing a batch of new compounds you helped design to see which one binds the target best.",
+        "reason": "designing and testing new compounds",
+        "points": {
+          "TUF": 2,
+          "TEM-DD": 2,
+          "NYU-CHEM": 2,
+          "DRX-DDD": 1,
+          "NEU-PBS": 1,
+          "RUT-PS": 1,
+          "BU-PHARM": 1,
+          "GU-BIO": 1
+        }
+      },
+      "B": {
+        "text": "Growing cells and running experiments to work out how a disease happens at the molecular level.",
+        "reason": "cell-based research into how disease works",
+        "points": {
+          "JHU-CMM": 2,
+          "SIN": 2,
+          "CWRU-BIOCHEM": 2,
+          "PENN": 1,
+          "BU-MCBB": 2,
+          "NYU-BIO": 2,
+          "UML-BIO": 1,
+          "FOR-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "title": "Delivery or discovery",
+      "prompt": "Which problem would you rather work on?",
+      "A": {
+        "text": "Getting a drug that already works into the body the right way: a pill, an injection or a nanoparticle.",
+        "reason": "drug delivery and formulation",
+        "points": {
+          "TEM-DDEL": 2,
+          "NEU-PBS": 2,
+          "RUT-PS": 2,
+          "UML-PHARM": 2,
+          "CWRU-TPS": 1
+        }
+      },
+      "B": {
+        "text": "Finding a new drug candidate in the first place: picking targets, screening and ranking hits.",
+        "reason": "finding new drug candidates",
+        "points": {
+          "TUF": 2,
+          "TEM-DD": 2,
+          "NYU-CHEM": 1,
+          "DRX-DDD": 1,
+          "BU-PHARM": 1,
+          "GU-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "title": "Pace",
+      "prompt": "Which plan sounds better?",
+      "A": {
+        "text": "Finish in about a year and get back to work sooner.",
+        "reason": "finishing in about a year",
+        "points": {
+          "TEM-DD": 1,
+          "GU-PHARM": 2,
+          "BU-PHARM": 1,
+          "GU-BIO": 2,
+          "UML-PHARM": 2,
+          "SYR": 1,
+          "COL": 2
+        }
+      },
+      "B": {
+        "text": "Take about two years so you can go deep on a research project or an internship.",
+        "reason": "two years with room to go deep",
+        "points": {
+          "TUF": 2,
+          "JHU-CMM": 2,
+          "SIN": 1,
+          "DRX-DDD": 1,
+          "NEU-PBS": 1,
+          "BU-PHARM": 1,
+          "BRA": 1,
+          "NYU-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "title": "Who you learn beside",
+      "prompt": "Where would you rather learn the most?",
+      "A": {
+        "text": "Inside a pharma or biotech company on a paid co-op or internship.",
+        "reason": "learning inside a company on a co-op or internship",
+        "points": {
+          "TUF": 1,
+          "NEU-PBS": 2,
+          "GU-BIO": 1,
+          "BRA": 2,
+          "SYR": 2,
+          "DRX-BIO": 1,
+          "RUT-MBS": 1,
+          "NEU-BIO": 2
+        }
+      },
+      "B": {
+        "text": "Next to a faculty mentor whose lab publishes research papers.",
+        "reason": "a faculty mentor with a publishing lab",
+        "points": {
+          "JHU-CMM": 2,
+          "TEM-DD": 1,
+          "SIN": 2,
+          "CWRU-BIOCHEM": 2,
+          "TEM-DDEL": 1,
+          "GU-PHARM": 1,
+          "BU-MCBB": 2,
+          "NYU-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "title": "Five years out",
+      "prompt": "Five years from now, which would you rather be doing?",
+      "A": {
+        "text": "Running experiments as a scientist, or working toward a PhD.",
+        "reason": "a path toward bench science or a PhD",
+        "points": {
+          "TUF": 2,
+          "JHU-CMM": 2,
+          "SIN": 2,
+          "CWRU-BIOCHEM": 2,
+          "NYU-CHEM": 1,
+          "GU-PHARM": 1,
+          "BU-MCBB": 1
+        }
+      },
+      "B": {
+        "text": "Leading a project team, managing a trial timeline or working on the business side.",
+        "reason": "a path toward project, trial or business roles",
+        "points": {
+          "DRX-DDD": 2,
+          "PENN": 2,
+          "BRA": 2,
+          "SYR": 1,
+          "RUT-MBS": 2,
+          "NEU-BIO": 1,
+          "FOR-BE": 1
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "title": "Patient or test tube",
+      "prompt": "Which question is more interesting to you?",
+      "A": {
+        "text": "How does a drug behave in patients: dosing, side effects and why trials fail?",
+        "reason": "how drugs behave in patients",
+        "points": {
+          "DRX-DDD": 2,
+          "GU-PHARM": 1,
+          "BU-PHARM": 2,
+          "RUT-MBS": 2,
+          "CWRU-TPS": 2
+        }
+      },
+      "B": {
+        "text": "What is happening chemically and biologically inside the test tube?",
+        "reason": "chemistry and biology at the bench",
+        "points": {
+          "TEM-DD": 1,
+          "CWRU-BIOCHEM": 2,
+          "NYU-CHEM": 2,
+          "BU-MCBB": 1,
+          "DRX-BIO": 1,
+          "UML-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "title": "Best day",
+      "prompt": "Which would make a great day at work?",
+      "A": {
+        "text": "Working quietly through a tricky experiment until it finally works.",
+        "reason": "focused, hands-on experiment work",
+        "points": {
+          "TUF": 1,
+          "JHU-CMM": 1,
+          "TEM-DD": 1,
+          "SIN": 1,
+          "CWRU-BIOCHEM": 1,
+          "NYU-CHEM": 1,
+          "TEM-DDEL": 1,
+          "RUT-PS": 1
+        }
+      },
+      "B": {
+        "text": "Pulling a group of colleagues together to hit a deadline.",
+        "reason": "leading a team to a deadline",
+        "points": {
+          "DRX-DDD": 1,
+          "NEU-PBS": 1,
+          "PENN": 1,
+          "GU-BIO": 1,
+          "BRA": 1,
+          "SYR": 1,
+          "RUT-MBS": 1,
+          "NEU-BIO": 1,
+          "CWRU-TPS": 1
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "title": "Work and school",
+      "prompt": "Which setup would you choose?",
+      "A": {
+        "text": "Keep your current job and study evenings, weekends or online.",
+        "reason": "studying while keeping your job",
+        "points": {
+          "DRX-DDD": 1,
+          "TEM-PSM": 2,
+          "FOR-BE": 2,
+          "JHU-AAP": 2
+        }
+      },
+      "B": {
+        "text": "Leave work and study full time on campus.",
+        "reason": "full-time study on campus",
+        "points": {
+          "TUF": 1,
+          "JHU-CMM": 1,
+          "TEM-DD": 1,
+          "SIN": 1,
+          "TEM-DDEL": 1,
+          "NEU-PBS": 1,
+          "GU-PHARM": 1,
+          "PENN": 1,
+          "RUT-PS": 1,
+          "BU-PHARM": 1,
+          "DRX-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "title": "Cost or name",
+      "prompt": "Which matters more to you?",
+      "A": {
+        "text": "Keeping the cost down, even if the school name is less famous.",
+        "reason": "keeping the cost down",
+        "points": {
+          "TEM-DD": 2,
+          "TEM-DDEL": 2,
+          "RUT-PS": 2,
+          "UML-PHARM": 2,
+          "DRX-BIO": 1,
+          "RUT-MBS": 1,
+          "UML-BIO": 1,
+          "TEM-PSM": 1
+        }
+      },
+      "B": {
+        "text": "Paying more for a well-known name and alumni network.",
+        "reason": "a well-known name and network",
+        "points": {
+          "TUF": 1,
+          "JHU-CMM": 2,
+          "SIN": 1,
+          "NYU-CHEM": 1,
+          "GU-PHARM": 1,
+          "PENN": 2,
+          "NYU-BIO": 1,
+          "COL": 2
+        }
+      }
+    },
+    {
+      "id": "q11",
+      "title": "City, part 1",
+      "prompt": "Which would you pick?",
+      "A": {
+        "text": "Stay in or near New York City.",
+        "reason": "staying near New York City",
+        "points": {
+          "SIN": 2,
+          "NYU-CHEM": 2,
+          "RUT-PS": 1,
+          "NYU-BIO": 2,
+          "COL": 2,
+          "RUT-MBS": 1,
+          "FOR-BE": 1,
+          "FOR-BIO": 1
+        }
+      },
+      "B": {
+        "text": "Move to Boston.",
+        "reason": "moving to Boston",
+        "points": {
+          "TUF": 2,
+          "NEU-PBS": 2,
+          "BU-PHARM": 2,
+          "BU-MCBB": 2,
+          "UML-PHARM": 2,
+          "BRA": 2,
+          "NEU-BIO": 2,
+          "UML-BIO": 2
+        }
+      }
+    },
+    {
+      "id": "q12",
+      "title": "City, part 2",
+      "prompt": "And between these two?",
+      "A": {
+        "text": "Philadelphia.",
+        "reason": "Philadelphia",
+        "points": {
+          "TEM-DD": 2,
+          "TEM-DDEL": 2,
+          "DRX-DDD": 2,
+          "PENN": 2,
+          "DRX-BIO": 2,
+          "TEM-PSM": 2
+        }
+      },
+      "B": {
+        "text": "Anywhere else on the East Coast or nearby, such as DC, Baltimore, upstate New York or Cleveland, if the program fits.",
+        "reason": "elsewhere on the East Coast",
+        "points": {
+          "JHU-CMM": 2,
+          "CWRU-BIOCHEM": 2,
+          "GU-PHARM": 2,
+          "GU-BIO": 2,
+          "SYR": 2,
+          "CWRU-TPS": 2,
+          "JHU-AAP": 2
+        }
+      }
+    }
+  ]
+}
