@@ -15,32 +15,38 @@ test("every survey file has no problems", () => {
   }
 });
 
-test("biotech-masters has 12 questions and 29 programs", () => {
-  assert.equal(survey.questions.length, 12);
-  assert.equal(survey.offerings.length, 29);
+test("biotech-masters has 36 questions and 35 programs", () => {
+  assert.equal(survey.questions.length, 36);
+  assert.equal(survey.offerings.length, 35);
 });
 
 test("max points match the scoring map", () => {
   const expected = {
-    TUF: 16, "JHU-CMM": 16, "TEM-DD": 15, SIN: 14, "CWRU-BIOCHEM": 12, "NYU-CHEM": 11, "TEM-DDEL": 11,
-    "DRX-DDD": 11, "NEU-PBS": 11, "GU-PHARM": 11, PENN: 10, "RUT-PS": 10, "BU-PHARM": 10, "GU-BIO": 10,
-    "BU-MCBB": 9, "UML-PHARM": 9, BRA: 9, SYR: 9, "NYU-BIO": 8, COL: 8, "DRX-BIO": 8, "RUT-MBS": 8,
-    "NEU-BIO": 8, "CWRU-TPS": 7, "UML-BIO": 6, "TEM-PSM": 5, "FOR-BE": 4, "JHU-AAP": 4, "FOR-BIO": 2,
+    "NEU-MEDCHEM": 11, "MCPHS-MEDCHEM": 12, "STEV-CHEMBIO": 13, "NYU-CHEM": 12, TUF: 14, "GU-PHARM": 12,
+    "BU-PHARM": 12, "NEU-PBS": 11, "UML-PHARM": 10, "RUT-PS": 10, "TEM-DDEL": 9, "LIU-PHARMIP": 10,
+    "SJU-PS": 13, "CWRU-TPS": 10, "TEM-DD": 15, "DRX-DDD": 12, "JHU-CMM": 13, SIN: 14, "CWRU-BIOCHEM": 12,
+    "BU-MCBB": 12, "NYU-BIO": 10, "FOR-BIO": 9, BRA: 14, SYR: 13, "TEM-PSM": 13, "UML-BIO": 9, "DRX-BIO": 9,
+    "NEU-BIO": 12, PENN: 11, "UMB-BIO": 12, COL: 11, "JHU-AAP": 8, "GU-BIO": 13, "RUT-MBS": 10, "FOR-BE": 9,
   };
   for (const [code, max] of Object.entries(expected)) assert.equal(maxPoints(survey, code), max, code);
 });
 
-test("scores use points / max(max points, 10)", () => {
-  const answers = all("A");
-  const byCode = Object.fromEntries(scoreAll(survey, answers).map((r) => [r.code, r]));
-  // Tufts, all A: Q1 2 + Q2 2 + Q5 1 + Q6 2 + Q8 1 = 8 of 16.
-  assert.equal(byCode.TUF.points, 8);
-  assert.equal(byCode.TUF.percent, 50);
-  // Fordham Biological Sciences, all A: Q11 1 point, max 2 floored to 10.
-  assert.equal(byCode["FOR-BIO"].percent, 10);
-  // BU Pharmacology scores on both sides of Q4.
-  const b = Object.fromEntries(scoreAll(survey, { ...answers, q4: "B" }).map((r) => [r.code, r]));
-  assert.equal(b["BU-PHARM"].points, byCode["BU-PHARM"].points);
+test("no program scores on both sides of a question", () => {
+  for (const q of survey.questions) {
+    const both = Object.keys(q.A.points).filter((c) => c in q.B.points);
+    assert.deepEqual(both, [], q.id);
+  }
+});
+
+test("scores use points / max(max points, 8)", () => {
+  const byCode = Object.fromEntries(scoreAll(survey, all("A")).map((r) => [r.code, r]));
+  // Tufts, all A: 10 of 14 points.
+  assert.equal(byCode.TUF.points, 10);
+  assert.equal(byCode.TUF.percent, 71);
+  // Fordham Biological Sciences, all A: 2 of 9 points.
+  assert.equal(byCode["FOR-BIO"].percent, 22);
+  // Johns Hopkins AAP has 8 max points, equal to the floor: 4 of 8.
+  assert.equal(byCode["JHU-AAP"].percent, 50);
 });
 
 test("results are ranked and limited to showTop, with reasons", () => {
@@ -59,7 +65,7 @@ test("hidden programs are left out", () => {
 test("every question must be answered", () => {
   const partial = all("A");
   delete partial.q7;
-  assert.match(checkAnswers(survey, partial), /Patient or test tube/);
+  assert.match(checkAnswers(survey, partial), /Curve or creek/);
   assert.equal(checkAnswers(survey, all("B")), null);
 });
 
@@ -68,7 +74,7 @@ test("summary lists matches and answers", () => {
   const text = summaryText(survey, answers, topMatches(survey, answers), "student@example.com");
   assert.match(text, /Student email: student@example.com/);
   assert.match(text, /1\. .+% match/);
-  assert.match(text, /Q12 City, part 2: A/);
+  assert.match(text, /Q36 Product team or mouse model: A/);
 });
 
 test("access code check is case and space insensitive", async () => {

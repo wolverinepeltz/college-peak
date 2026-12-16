@@ -1,2 +1,4 @@
 node_modules/
 .DS_Store
+scripts/winners/data.h
+scripts/winners/winners

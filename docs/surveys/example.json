@@ -67,6 +67,26 @@
           "ARTS-DES": 2
         }
       }
+    },
+    {
+      "id": "q3",
+      "title": "Screens or walls",
+      "prompt": "Which would you rather do on a weekend?",
+      "A": {
+        "text": "Writing code to make a game or app work.",
+        "reason": "building software",
+        "points": {
+          "TECH-CS": 2
+        }
+      },
+      "B": {
+        "text": "Painting a mural with friends.",
+        "reason": "making art with others",
+        "points": {
+          "ARTS-DES": 1,
+          "STATE-ENG": 1
+        }
+      }
     }
   ]
 }

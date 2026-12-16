@@ -1,28 +1,98 @@
 {
   "title": "Program Match Survey",
   "brand": "College Peak Advisors",
-  "intro": "Twelve quick questions. For each one, pick the option that sounds more like you. There are no wrong answers. When you finish, you will see the programs that match you best and can send your results to your advisor.",
+  "intro": "36 quick questions about the kind of work you would enjoy. Each one shows two kinds of work. Pick the one that sounds more like you, even if both sound good. There are no wrong answers. When you finish, you will see the programs that match you best and can send your results to your advisor.",
   "advisorEmail": "chris@collegepeak.net",
   "accessCodeHash": "6358d9b37d27cb28bd52f270183844ba1625cb264a8e28de80a0e41157af3ccd",
   "scoring": {
-    "minimumMaxPoints": 10,
+    "minimumMaxPoints": 8,
     "showTop": 8,
     "reasonsPerMatch": 3
   },
   "offerings": [
+    {
+      "code": "NEU-MEDCHEM",
+      "name": "Northeastern MS Medicinal Chemistry and Drug Discovery",
+      "active": true
+    },
+    {
+      "code": "MCPHS-MEDCHEM",
+      "name": "MCPHS MS Medicinal Chemistry",
+      "active": true
+    },
+    {
+      "code": "STEV-CHEMBIO",
+      "name": "Stevens MS Chemical Biology",
+      "active": true
+    },
+    {
+      "code": "NYU-CHEM",
+      "name": "NYU MS Chemistry",
+      "active": true
+    },
     {
       "code": "TUF",
       "name": "Tufts MS Pharmacology and Drug Development",
       "active": true
     },
     {
-      "code": "JHU-CMM",
-      "name": "Johns Hopkins MS Cellular and Molecular Medicine",
+      "code": "GU-PHARM",
+      "name": "Georgetown MS Pharmacology",
+      "active": true
+    },
+    {
+      "code": "BU-PHARM",
+      "name": "BU MS Pharmacology",
+      "active": true
+    },
+    {
+      "code": "NEU-PBS",
+      "name": "Northeastern MS Pharmaceutical and Biomedical Sciences",
+      "active": true
+    },
+    {
+      "code": "UML-PHARM",
+      "name": "UMass Lowell MS Pharmaceutical Sciences",
+      "active": true
+    },
+    {
+      "code": "RUT-PS",
+      "name": "Rutgers MS Pharmaceutical Science",
+      "active": true
+    },
+    {
+      "code": "TEM-DDEL",
+      "name": "Temple MS Drug Delivery",
+      "active": true
+    },
+    {
+      "code": "LIU-PHARMIP",
+      "name": "LIU Brooklyn MS Pharmaceutics (Industrial Pharmacy)",
+      "active": true
+    },
+    {
+      "code": "SJU-PS",
+      "name": "St. John's MS Pharmaceutical Sciences",
+      "active": true
+    },
+    {
+      "code": "CWRU-TPS",
+      "name": "Case Western MS Translational Pharmaceutical Science",
       "active": true
     },
     {
       "code": "TEM-DD",
       "name": "Temple MS Drug Discovery",
+      "active": true
+    },
+    {
+      "code": "DRX-DDD",
+      "name": "Drexel MS Drug Discovery and Development",
+      "active": true
+    },
+    {
+      "code": "JHU-CMM",
+      "name": "Johns Hopkins MS Cellular and Molecular Medicine",
       "active": true
     },
     {
@@ -36,58 +106,18 @@
       "active": true
     },
     {
-      "code": "NYU-CHEM",
-      "name": "NYU MS Chemistry",
-      "active": true
-    },
-    {
-      "code": "TEM-DDEL",
-      "name": "Temple MS Drug Delivery",
-      "active": true
-    },
-    {
-      "code": "DRX-DDD",
-      "name": "Drexel MS Drug Discovery and Development",
-      "active": true
-    },
-    {
-      "code": "NEU-PBS",
-      "name": "Northeastern MS Pharmaceutical and Biomedical Sciences",
-      "active": true
-    },
-    {
-      "code": "GU-PHARM",
-      "name": "Georgetown MS Pharmacology",
-      "active": true
-    },
-    {
-      "code": "PENN",
-      "name": "Penn Master of Biotechnology",
-      "active": true
-    },
-    {
-      "code": "RUT-PS",
-      "name": "Rutgers MS Pharmaceutical Science",
-      "active": true
-    },
-    {
-      "code": "BU-PHARM",
-      "name": "BU MS Pharmacology",
-      "active": true
-    },
-    {
-      "code": "GU-BIO",
-      "name": "Georgetown MS Biotechnology",
-      "active": true
-    },
-    {
       "code": "BU-MCBB",
       "name": "BU MS Molecular Biology, Cell Biology and Biochemistry",
       "active": true
     },
     {
-      "code": "UML-PHARM",
-      "name": "UMass Lowell MS Pharmaceutical Sciences",
+      "code": "NYU-BIO",
+      "name": "NYU MS Biology",
+      "active": true
+    },
+    {
+      "code": "FOR-BIO",
+      "name": "Fordham MS Biological Sciences",
       "active": true
     },
     {
@@ -101,33 +131,8 @@
       "active": true
     },
     {
-      "code": "NYU-BIO",
-      "name": "NYU MS Biology",
-      "active": true
-    },
-    {
-      "code": "COL",
-      "name": "Columbia MA Biotechnology",
-      "active": true
-    },
-    {
-      "code": "DRX-BIO",
-      "name": "Drexel MS Biotechnology",
-      "active": true
-    },
-    {
-      "code": "RUT-MBS",
-      "name": "Rutgers MBS Drug Discovery and Development",
-      "active": true
-    },
-    {
-      "code": "NEU-BIO",
-      "name": "Northeastern MS Biotechnology",
-      "active": true
-    },
-    {
-      "code": "CWRU-TPS",
-      "name": "Case Western MS Translational Pharmaceutical Science",
+      "code": "TEM-PSM",
+      "name": "Temple PSM Biotechnology",
       "active": true
     },
     {
@@ -136,13 +141,28 @@
       "active": true
     },
     {
-      "code": "TEM-PSM",
-      "name": "Temple PSM Biotechnology",
+      "code": "DRX-BIO",
+      "name": "Drexel MS Biotechnology",
       "active": true
     },
     {
-      "code": "FOR-BE",
-      "name": "Fordham MS Biotechnology Enterprise",
+      "code": "NEU-BIO",
+      "name": "Northeastern MS Biotechnology",
+      "active": true
+    },
+    {
+      "code": "PENN",
+      "name": "Penn Master of Biotechnology",
+      "active": true
+    },
+    {
+      "code": "UMB-BIO",
+      "name": "UMass Boston MS Biotechnology and Biomedical Science",
+      "active": false
+    },
+    {
+      "code": "COL",
+      "name": "Columbia MA Biotechnology",
       "active": true
     },
     {
@@ -151,396 +171,877 @@
       "active": true
     },
     {
-      "code": "FOR-BIO",
-      "name": "Fordham MS Biological Sciences",
+      "code": "GU-BIO",
+      "name": "Georgetown MS Biotechnology",
+      "active": true
+    },
+    {
+      "code": "RUT-MBS",
+      "name": "Rutgers MBS Drug Discovery and Development",
+      "active": true
+    },
+    {
+      "code": "FOR-BE",
+      "name": "Fordham MS Biotechnology Enterprise",
       "active": true
     }
   ],
   "questions": [
     {
       "id": "q1",
-      "title": "Lab time",
-      "prompt": "Which would you rather spend most of your lab time on?",
+      "title": "Redesign or dose",
+      "prompt": "Which would you rather spend a week doing?",
       "A": {
-        "text": "One semester-long project in a faculty lab, where you own an experiment from design to results and write it up as a thesis.",
-        "reason": "a thesis project in a faculty lab",
+        "text": "Sketching changes to a molecule so it grips a cancer protein more tightly, then making the new versions.",
+        "reason": "redesigning molecules to bind a target",
         "points": {
-          "TUF": 2,
-          "JHU-CMM": 2,
-          "TEM-DD": 2,
-          "SIN": 2,
-          "CWRU-BIOCHEM": 1,
+          "NEU-MEDCHEM": 2,
+          "MCPHS-MEDCHEM": 2,
+          "STEV-CHEMBIO": 2,
           "NYU-CHEM": 1,
-          "TEM-DDEL": 2,
-          "GU-PHARM": 2,
-          "RUT-PS": 2,
-          "BU-PHARM": 2,
-          "BU-MCBB": 1,
-          "NYU-BIO": 1
+          "TEM-DD": 1,
+          "SJU-PS": 1
         }
       },
       "B": {
-        "text": "Several lab courses that teach a wide set of techniques, then putting them to use in an internship or co-op.",
-        "reason": "broad lab training plus an internship or co-op",
+        "text": "Giving a new anxiety drug to mice and scoring how their behavior changes.",
+        "reason": "testing how a drug changes behavior",
         "points": {
-          "NEU-PBS": 1,
-          "PENN": 1,
-          "GU-BIO": 2,
-          "UML-PHARM": 1,
-          "BRA": 1,
-          "SYR": 2,
-          "COL": 2,
-          "DRX-BIO": 2,
-          "NEU-BIO": 2,
-          "CWRU-TPS": 1,
-          "UML-BIO": 1
+          "TUF": 2
         }
       }
     },
     {
       "id": "q2",
-      "title": "Molecules or cells",
-      "prompt": "Which afternoon sounds more fun?",
+      "title": "Pills or fish",
+      "prompt": "Which project would you pick?",
       "A": {
-        "text": "Testing a batch of new compounds you helped design to see which one binds the target best.",
-        "reason": "designing and testing new compounds",
+        "text": "Working out the recipe for a tablet so it dissolves at just the right speed in the stomach.",
+        "reason": "designing how a pill releases its drug",
         "points": {
-          "TUF": 2,
-          "TEM-DD": 2,
-          "NYU-CHEM": 2,
-          "DRX-DDD": 1,
-          "NEU-PBS": 1,
-          "RUT-PS": 1,
-          "BU-PHARM": 1,
-          "GU-BIO": 1
+          "NEU-PBS": 2,
+          "UML-PHARM": 2,
+          "RUT-PS": 2,
+          "TEM-DDEL": 2,
+          "LIU-PHARMIP": 2,
+          "SJU-PS": 2
         }
       },
       "B": {
-        "text": "Growing cells and running experiments to work out how a disease happens at the molecular level.",
-        "reason": "cell-based research into how disease works",
+        "text": "Watching zebrafish embryos develop to see which genes build the heart.",
+        "reason": "studying how genes build an organism",
         "points": {
-          "JHU-CMM": 2,
-          "SIN": 2,
-          "CWRU-BIOCHEM": 2,
-          "PENN": 1,
-          "BU-MCBB": 2,
           "NYU-BIO": 2,
-          "UML-BIO": 1,
-          "FOR-BIO": 1
+          "FOR-BIO": 2,
+          "BU-MCBB": 1
         }
       }
     },
     {
       "id": "q3",
-      "title": "Delivery or discovery",
-      "prompt": "Which problem would you rather work on?",
+      "title": "Tanks or arrows",
+      "prompt": "Which project would you pick?",
       "A": {
-        "text": "Getting a drug that already works into the body the right way: a pill, an injection or a nanoparticle.",
-        "reason": "drug delivery and formulation",
+        "text": "Running a bioreactor full of cells that make an antibody drug, tuning feed and temperature to raise the yield.",
+        "reason": "growing cells to make a biologic drug",
         "points": {
-          "TEM-DDEL": 2,
-          "NEU-PBS": 2,
-          "RUT-PS": 2,
-          "UML-PHARM": 2,
-          "CWRU-TPS": 1
+          "NEU-BIO": 2,
+          "PENN": 2,
+          "SYR": 2,
+          "DRX-BIO": 1,
+          "BRA": 1
         }
       },
       "B": {
-        "text": "Finding a new drug candidate in the first place: picking targets, screening and ranking hits.",
-        "reason": "finding new drug candidates",
+        "text": "Working out, step by step, how the atoms move during a chemical reaction.",
+        "reason": "working out how reactions happen",
         "points": {
-          "TUF": 2,
-          "TEM-DD": 2,
-          "NYU-CHEM": 1,
-          "DRX-DDD": 1,
-          "BU-PHARM": 1,
-          "GU-BIO": 1
+          "NYU-CHEM": 2,
+          "STEV-CHEMBIO": 1
         }
       }
     },
     {
       "id": "q4",
-      "title": "Pace",
-      "prompt": "Which plan sounds better?",
+      "title": "Market or structure",
+      "prompt": "Which job would you rather have for a semester?",
       "A": {
-        "text": "Finish in about a year and get back to work sooner.",
-        "reason": "finishing in about a year",
+        "text": "Building the business case for a new drug: how many patients, what price, what it costs to launch.",
+        "reason": "building the business case for a drug",
         "points": {
-          "TEM-DD": 1,
-          "GU-PHARM": 2,
-          "BU-PHARM": 1,
-          "GU-BIO": 2,
-          "UML-PHARM": 2,
-          "SYR": 1,
-          "COL": 2
+          "RUT-MBS": 2,
+          "BRA": 2,
+          "DRX-DDD": 1,
+          "TEM-PSM": 1
         }
       },
       "B": {
-        "text": "Take about two years so you can go deep on a research project or an internship.",
-        "reason": "two years with room to go deep",
+        "text": "Purifying a protein and solving its 3D shape so you can see where a drug could fit.",
+        "reason": "solving protein structures",
         "points": {
-          "TUF": 2,
-          "JHU-CMM": 2,
-          "SIN": 1,
-          "DRX-DDD": 1,
-          "NEU-PBS": 1,
-          "BU-PHARM": 1,
-          "BRA": 1,
-          "NYU-BIO": 1
+          "CWRU-BIOCHEM": 2,
+          "BU-MCBB": 2,
+          "STEV-CHEMBIO": 1
         }
       }
     },
     {
       "id": "q5",
-      "title": "Who you learn beside",
-      "prompt": "Where would you rather learn the most?",
+      "title": "Gene or filing",
+      "prompt": "Which would you rather spend a week doing?",
       "A": {
-        "text": "Inside a pharma or biotech company on a paid co-op or internship.",
-        "reason": "learning inside a company on a co-op or internship",
+        "text": "Using CRISPR to switch off a gene in human cells and checking whether disease features appear.",
+        "reason": "gene editing to study disease",
         "points": {
-          "TUF": 1,
-          "NEU-PBS": 2,
-          "GU-BIO": 1,
-          "BRA": 2,
-          "SYR": 2,
-          "DRX-BIO": 1,
-          "RUT-MBS": 1,
-          "NEU-BIO": 2
+          "JHU-CMM": 2,
+          "SIN": 2,
+          "UMB-BIO": 1,
+          "UML-BIO": 1
         }
       },
       "B": {
-        "text": "Next to a faculty mentor whose lab publishes research papers.",
-        "reason": "a faculty mentor with a publishing lab",
+        "text": "Writing the safety section of a drug company's application to the FDA.",
+        "reason": "regulatory writing for the FDA",
         "points": {
-          "JHU-CMM": 2,
-          "TEM-DD": 1,
-          "SIN": 2,
-          "CWRU-BIOCHEM": 2,
-          "TEM-DDEL": 1,
-          "GU-PHARM": 1,
-          "BU-MCBB": 2,
-          "NYU-BIO": 1
+          "CWRU-TPS": 2,
+          "BU-PHARM": 1,
+          "DRX-DDD": 1
         }
       }
     },
     {
       "id": "q6",
-      "title": "Five years out",
-      "prompt": "Five years from now, which would you rather be doing?",
+      "title": "Flask or checklist",
+      "prompt": "Which project would you pick?",
       "A": {
-        "text": "Running experiments as a scientist, or working toward a PhD.",
-        "reason": "a path toward bench science or a PhD",
+        "text": "Building a new drug candidate over several reaction steps and purifying it until it is clean.",
+        "reason": "multi-step synthesis at the bench",
         "points": {
-          "TUF": 2,
-          "JHU-CMM": 2,
-          "SIN": 2,
-          "CWRU-BIOCHEM": 2,
-          "NYU-CHEM": 1,
-          "GU-PHARM": 1,
-          "BU-MCBB": 1
+          "NYU-CHEM": 2,
+          "NEU-MEDCHEM": 2,
+          "MCPHS-MEDCHEM": 2,
+          "STEV-CHEMBIO": 1
         }
       },
       "B": {
-        "text": "Leading a project team, managing a trial timeline or working on the business side.",
-        "reason": "a path toward project, trial or business roles",
+        "text": "Running the quality-control tests that decide whether a batch of a biologic drug can ship.",
+        "reason": "quality-control testing",
         "points": {
-          "DRX-DDD": 2,
-          "PENN": 2,
           "BRA": 2,
-          "SYR": 1,
-          "RUT-MBS": 2,
-          "NEU-BIO": 1,
-          "FOR-BE": 1
+          "SYR": 2,
+          "TEM-PSM": 2,
+          "UML-BIO": 2,
+          "DRX-BIO": 2,
+          "NEU-BIO": 2,
+          "PENN": 2,
+          "UMB-BIO": 2,
+          "COL": 2,
+          "JHU-AAP": 2,
+          "GU-BIO": 2
         }
       }
     },
     {
       "id": "q7",
-      "title": "Patient or test tube",
-      "prompt": "Which question is more interesting to you?",
+      "title": "Curve or creek",
+      "prompt": "Which sounds more like you?",
       "A": {
-        "text": "How does a drug behave in patients: dosing, side effects and why trials fail?",
-        "reason": "how drugs behave in patients",
+        "text": "Treating cells that carry a drug's receptor with 10 doses and plotting how strongly each one responds.",
+        "reason": "measuring how drugs act on receptors",
         "points": {
-          "DRX-DDD": 2,
-          "GU-PHARM": 1,
+          "TUF": 2,
+          "GU-PHARM": 2,
           "BU-PHARM": 2,
-          "RUT-MBS": 2,
-          "CWRU-TPS": 2
+          "SIN": 1,
+          "SJU-PS": 1
         }
       },
       "B": {
-        "text": "What is happening chemically and biologically inside the test tube?",
-        "reason": "chemistry and biology at the bench",
+        "text": "Collecting insects and plants at city parks to track how the species mix changes over a season.",
+        "reason": "field ecology",
         "points": {
-          "TEM-DD": 1,
-          "CWRU-BIOCHEM": 2,
-          "NYU-CHEM": 2,
-          "BU-MCBB": 1,
-          "DRX-BIO": 1,
-          "UML-BIO": 1
+          "FOR-BIO": 2
         }
       }
     },
     {
       "id": "q8",
-      "title": "Best day",
-      "prompt": "Which would make a great day at work?",
+      "title": "Particles or pitch",
+      "prompt": "Which project would you pick?",
       "A": {
-        "text": "Working quietly through a tricky experiment until it finally works.",
-        "reason": "focused, hands-on experiment work",
+        "text": "Packing a drug into tiny particles that release it slowly over a week.",
+        "reason": "nanoparticle drug delivery",
         "points": {
-          "TUF": 1,
-          "JHU-CMM": 1,
-          "TEM-DD": 1,
-          "SIN": 1,
-          "CWRU-BIOCHEM": 1,
-          "NYU-CHEM": 1,
-          "TEM-DDEL": 1,
-          "RUT-PS": 1
+          "TEM-DDEL": 2,
+          "RUT-PS": 2,
+          "NEU-PBS": 1
         }
       },
       "B": {
-        "text": "Pulling a group of colleagues together to hit a deadline.",
-        "reason": "leading a team to a deadline",
+        "text": "Pitching a startup idea for a new lab tool to a room of investors.",
+        "reason": "pitching a startup",
         "points": {
-          "DRX-DDD": 1,
-          "NEU-PBS": 1,
-          "PENN": 1,
-          "GU-BIO": 1,
-          "BRA": 1,
-          "SYR": 1,
-          "RUT-MBS": 1,
-          "NEU-BIO": 1,
-          "CWRU-TPS": 1
+          "FOR-BE": 2,
+          "GU-BIO": 2,
+          "RUT-MBS": 1
         }
       }
     },
     {
       "id": "q9",
-      "title": "Work and school",
-      "prompt": "Which setup would you choose?",
+      "title": "Decide or measure",
+      "prompt": "Which job would you rather have for a semester?",
       "A": {
-        "text": "Keep your current job and study evenings, weekends or online.",
-        "reason": "studying while keeping your job",
+        "text": "Comparing three drug candidates on safety, cost and risk, and recommending which one the company should push forward.",
+        "reason": "choosing which drug moves forward",
         "points": {
-          "DRX-DDD": 1,
-          "TEM-PSM": 2,
-          "FOR-BE": 2,
-          "JHU-AAP": 2
+          "CWRU-TPS": 2,
+          "TEM-DD": 2,
+          "DRX-DDD": 2,
+          "TUF": 1,
+          "BU-PHARM": 1
         }
       },
       "B": {
-        "text": "Leave work and study full time on campus.",
-        "reason": "full-time study on campus",
+        "text": "Measuring how fast an enzyme works and what slows it down.",
+        "reason": "enzyme kinetics",
         "points": {
-          "TUF": 1,
-          "JHU-CMM": 1,
-          "TEM-DD": 1,
-          "SIN": 1,
-          "TEM-DDEL": 1,
-          "NEU-PBS": 1,
-          "GU-PHARM": 1,
-          "PENN": 1,
-          "RUT-PS": 1,
-          "BU-PHARM": 1,
-          "DRX-BIO": 1
+          "CWRU-BIOCHEM": 2,
+          "BU-MCBB": 2
         }
       }
     },
     {
       "id": "q10",
-      "title": "Cost or name",
-      "prompt": "Which matters more to you?",
+      "title": "Screen or clinic",
+      "prompt": "Which would you rather spend a week doing?",
       "A": {
-        "text": "Keeping the cost down, even if the school name is less famous.",
-        "reason": "keeping the cost down",
+        "text": "Using computer models to fit thousands of virtual compounds into a protein pocket and choosing which to make.",
+        "reason": "computer-aided drug design",
         "points": {
-          "TEM-DD": 2,
-          "TEM-DDEL": 2,
-          "RUT-PS": 2,
-          "UML-PHARM": 2,
-          "DRX-BIO": 1,
-          "RUT-MBS": 1,
-          "UML-BIO": 1,
-          "TEM-PSM": 1
+          "MCPHS-MEDCHEM": 2,
+          "NEU-MEDCHEM": 1,
+          "STEV-CHEMBIO": 1,
+          "GU-BIO": 1,
+          "JHU-AAP": 1
         }
       },
       "B": {
-        "text": "Paying more for a well-known name and alumni network.",
-        "reason": "a well-known name and network",
+        "text": "Working in a hospital research lab next to physicians, studying samples from their patients.",
+        "reason": "research alongside physicians",
         "points": {
-          "TUF": 1,
           "JHU-CMM": 2,
-          "SIN": 1,
-          "NYU-CHEM": 1,
-          "GU-PHARM": 1,
-          "PENN": 2,
-          "NYU-BIO": 1,
-          "COL": 2
+          "GU-PHARM": 1
         }
       }
     },
     {
       "id": "q11",
-      "title": "City, part 1",
-      "prompt": "Which would you pick?",
+      "title": "Test kit or drug combo",
+      "prompt": "Which project would you pick?",
       "A": {
-        "text": "Stay in or near New York City.",
-        "reason": "staying near New York City",
+        "text": "Developing a quick test that detects a virus in a nasal swab.",
+        "reason": "building diagnostic tests",
         "points": {
-          "SIN": 2,
-          "NYU-CHEM": 2,
-          "RUT-PS": 1,
-          "NYU-BIO": 2,
-          "COL": 2,
-          "RUT-MBS": 1,
-          "FOR-BE": 1,
-          "FOR-BIO": 1
+          "NEU-BIO": 2,
+          "UMB-BIO": 2,
+          "COL": 1
         }
       },
       "B": {
-        "text": "Move to Boston.",
-        "reason": "moving to Boston",
+        "text": "Finding out what happens when two common drugs are taken together, and which combos are risky.",
+        "reason": "drug interactions in patients",
         "points": {
-          "TUF": 2,
-          "NEU-PBS": 2,
-          "BU-PHARM": 2,
-          "BU-MCBB": 2,
-          "UML-PHARM": 2,
-          "BRA": 2,
-          "NEU-BIO": 2,
-          "UML-BIO": 2
+          "GU-PHARM": 2,
+          "SJU-PS": 2,
+          "BU-PHARM": 1
         }
       }
     },
     {
       "id": "q12",
-      "title": "City, part 2",
-      "prompt": "And between these two?",
+      "title": "Spectra or bacteria",
+      "prompt": "Which sounds more like you?",
       "A": {
-        "text": "Philadelphia.",
-        "reason": "Philadelphia",
+        "text": "Reading NMR and mass spec data to prove the structure of a compound you made.",
+        "reason": "proving chemical structures with instruments",
         "points": {
-          "TEM-DD": 2,
-          "TEM-DDEL": 2,
-          "DRX-DDD": 2,
-          "PENN": 2,
-          "DRX-BIO": 2,
-          "TEM-PSM": 2
+          "NYU-CHEM": 2,
+          "UML-PHARM": 1,
+          "TEM-DD": 1
         }
       },
       "B": {
-        "text": "Anywhere else on the East Coast or nearby, such as DC, Baltimore, upstate New York or Cleveland, if the program fits.",
-        "reason": "elsewhere on the East Coast",
+        "text": "Growing bacteria under antibiotics and tracking how they evolve resistance.",
+        "reason": "how bacteria evolve resistance",
+        "points": {
+          "NYU-BIO": 2,
+          "FOR-BIO": 1,
+          "CWRU-BIOCHEM": 1
+        }
+      }
+    },
+    {
+      "id": "q13",
+      "title": "Shelf life or immune cells",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Storing a drug product in heat and humidity for months and testing whether it still works.",
+        "reason": "stability testing of drug products",
+        "points": {
+          "NEU-PBS": 2,
+          "UML-PHARM": 2,
+          "RUT-PS": 2,
+          "TEM-DDEL": 2,
+          "LIU-PHARMIP": 2,
+          "SJU-PS": 2
+        }
+      },
+      "B": {
+        "text": "Following how immune cells fight an infection in mice.",
+        "reason": "immunology in animal models",
+        "points": {
+          "SIN": 2
+        }
+      }
+    },
+    {
+      "id": "q14",
+      "title": "Timeline or tag",
+      "prompt": "Which job would you rather have for a semester?",
+      "A": {
+        "text": "Keeping a drug project on schedule across the chemistry, safety and clinical teams.",
+        "reason": "managing a drug project",
+        "points": {
+          "DRX-DDD": 2,
+          "RUT-MBS": 2
+        }
+      },
+      "B": {
+        "text": "Attaching a glowing tag to a small molecule to watch where it goes inside a living cell.",
+        "reason": "chemical biology tools",
+        "points": {
+          "STEV-CHEMBIO": 2
+        }
+      }
+    },
+    {
+      "id": "q15",
+      "title": "Robots or code",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Running a robotic screen of 100,000 compounds and ranking the hits.",
+        "reason": "high-throughput screening",
+        "points": {
+          "TEM-DD": 2,
+          "JHU-AAP": 1,
+          "RUT-PS": 1
+        }
+      },
+      "B": {
+        "text": "Writing code to sift genome sequencing data for gene variants linked to a disease.",
+        "reason": "analyzing genome data with code",
+        "points": {
+          "NYU-BIO": 2,
+          "CWRU-TPS": 1,
+          "FOR-BE": 1
+        }
+      }
+    },
+    {
+      "id": "q16",
+      "title": "Living drugs or heat",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Engineering a patient's T cells into a cell therapy that hunts down cancer.",
+        "reason": "cell and gene therapy",
+        "points": {
+          "GU-BIO": 2,
+          "COL": 1,
+          "SIN": 1,
+          "NEU-PBS": 1
+        }
+      },
+      "B": {
+        "text": "Measuring how fast a reaction runs at different temperatures to understand its energy.",
+        "reason": "physical chemistry measurements",
+        "points": {
+          "NYU-CHEM": 2
+        }
+      }
+    },
+    {
+      "id": "q17",
+      "title": "Heartbeat or factory",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Testing how a new drug changes the beating of heart cells in a dish.",
+        "reason": "drug effects on heart cells",
+        "points": {
+          "TUF": 2,
+          "GU-PHARM": 2,
+          "BU-PHARM": 2,
+          "JHU-CMM": 1
+        }
+      },
+      "B": {
+        "text": "Scaling a drug recipe from a lab bench to a pilot-plant production line.",
+        "reason": "scaling up manufacturing",
+        "points": {
+          "LIU-PHARMIP": 2,
+          "PENN": 2,
+          "SJU-PS": 1
+        }
+      }
+    },
+    {
+      "id": "q18",
+      "title": "Fuel or deal",
+      "prompt": "Which sounds more like you?",
+      "A": {
+        "text": "Tracking how cancer cells rewire the way they burn sugar for energy.",
+        "reason": "cell metabolism",
+        "points": {
+          "CWRU-BIOCHEM": 2,
+          "SIN": 1
+        }
+      },
+      "B": {
+        "text": "Negotiating a deal to license a university's patent to a drug company.",
+        "reason": "licensing and deals",
+        "points": {
+          "RUT-MBS": 2,
+          "DRX-DDD": 1
+        }
+      }
+    },
+    {
+      "id": "q19",
+      "title": "Failure or toolkit",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Digging through clinical trial results to work out why a drug failed in patients.",
+        "reason": "learning why drugs fail in trials",
+        "points": {
+          "CWRU-TPS": 2,
+          "TEM-DD": 2,
+          "DRX-DDD": 2,
+          "TUF": 1
+        }
+      },
+      "B": {
+        "text": "Switching between PCR, cloning, western blots and cell culture all in the same week.",
+        "reason": "a wide range of lab techniques",
+        "points": {
+          "BRA": 2,
+          "SYR": 2,
+          "TEM-PSM": 2,
+          "UML-BIO": 2,
+          "DRX-BIO": 2,
+          "NEU-BIO": 2,
+          "PENN": 2,
+          "UMB-BIO": 2,
+          "COL": 2,
+          "JHU-AAP": 2,
+          "GU-BIO": 2
+        }
+      }
+    },
+    {
+      "id": "q20",
+      "title": "Small change or new DNA",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Comparing a family of similar compounds to find which small change made them stronger.",
+        "reason": "structure-activity studies",
+        "points": {
+          "NEU-MEDCHEM": 2,
+          "MCPHS-MEDCHEM": 2,
+          "STEV-CHEMBIO": 2,
+          "TEM-DD": 1
+        }
+      },
+      "B": {
+        "text": "Putting a new gene into bacteria so they produce a useful protein.",
+        "reason": "recombinant DNA work",
+        "points": {
+          "UML-BIO": 2,
+          "NYU-BIO": 2,
+          "DRX-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q21",
+      "title": "Blood levels or mini-organs",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Measuring drug levels in blood over a day to set how often a patient should take a dose.",
+        "reason": "pharmacokinetics and dosing",
+        "points": {
+          "RUT-PS": 2,
+          "UML-PHARM": 2,
+          "TEM-DDEL": 1,
+          "TEM-DD": 1
+        }
+      },
+      "B": {
+        "text": "Growing mini-organs from patient stem cells to test what goes wrong in a disease.",
+        "reason": "organoid disease models",
         "points": {
           "JHU-CMM": 2,
+          "SIN": 2,
+          "UMB-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q22",
+      "title": "Forecast or misfold",
+      "prompt": "Which job would you rather have for a semester?",
+      "A": {
+        "text": "Analyzing sales and market data to forecast demand for a new medicine.",
+        "reason": "market analysis",
+        "points": {
+          "FOR-BE": 2,
+          "TEM-PSM": 1
+        }
+      },
+      "B": {
+        "text": "Studying how a protein misfolds into clumps like those in Alzheimer's.",
+        "reason": "protein folding and disease",
+        "points": {
           "CWRU-BIOCHEM": 2,
-          "GU-PHARM": 2,
-          "GU-BIO": 2,
-          "SYR": 2,
+          "BU-MCBB": 2,
+          "JHU-CMM": 1
+        }
+      }
+    },
+    {
+      "id": "q23",
+      "title": "Rules or resistance",
+      "prompt": "Which sounds more like you?",
+      "A": {
+        "text": "Running a manufacturing step under strict FDA rules and documenting every action.",
+        "reason": "regulated manufacturing",
+        "points": {
+          "TEM-PSM": 2,
+          "SYR": 1,
+          "LIU-PHARMIP": 1
+        }
+      },
+      "B": {
+        "text": "Figuring out why a cancer drug stops working after a few months.",
+        "reason": "drug resistance in cancer",
+        "points": {
+          "TUF": 2,
+          "GU-PHARM": 1,
+          "CWRU-BIOCHEM": 1
+        }
+      }
+    },
+    {
+      "id": "q24",
+      "title": "First in human or protein map",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Planning the animal studies a drug needs before its first human trial.",
+        "reason": "planning the path to human trials",
+        "points": {
           "CWRU-TPS": 2,
-          "JHU-AAP": 2
+          "TEM-DD": 2,
+          "DRX-DDD": 2,
+          "BU-PHARM": 2,
+          "RUT-MBS": 1
+        }
+      },
+      "B": {
+        "text": "Mapping which proteins stick to each other inside a cell.",
+        "reason": "protein interaction mapping",
+        "points": {
+          "BU-MCBB": 2,
+          "STEV-CHEMBIO": 1
+        }
+      }
+    },
+    {
+      "id": "q25",
+      "title": "Slower breakdown or co-op",
+      "prompt": "Which job would you rather have for a semester?",
+      "A": {
+        "text": "Tweaking a compound so the liver breaks it down more slowly.",
+        "reason": "improving how long a drug lasts",
+        "points": {
+          "MCPHS-MEDCHEM": 2,
+          "RUT-PS": 1
+        }
+      },
+      "B": {
+        "text": "Spending six months on a paid co-op inside a biotech company, on whatever project the team needs.",
+        "reason": "a company co-op",
+        "points": {
+          "NEU-BIO": 2,
+          "BRA": 2,
+          "SYR": 2,
+          "NEU-MEDCHEM": 1,
+          "NEU-PBS": 1,
+          "UMB-BIO": 1,
+          "GU-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q26",
+      "title": "Patch or policy",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Designing a skin patch or inhaler that delivers a drug without a needle.",
+        "reason": "designing new dosage forms",
+        "points": {
+          "TEM-DDEL": 2,
+          "LIU-PHARMIP": 1,
+          "NEU-PBS": 1
+        }
+      },
+      "B": {
+        "text": "Studying how FDA law and drug pricing rules shape what companies can sell.",
+        "reason": "drug law and policy",
+        "points": {
+          "FOR-BE": 2,
+          "CWRU-TPS": 1
+        }
+      }
+    },
+    {
+      "id": "q27",
+      "title": "New reaction or tumors",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Inventing a new reaction that builds a tricky chemical bond in fewer steps.",
+        "reason": "inventing new chemical reactions",
+        "points": {
+          "NYU-CHEM": 2
+        }
+      },
+      "B": {
+        "text": "Comparing tumor samples from patients to find which genes are switched on in the cancer.",
+        "reason": "studying patient tumors",
+        "points": {
+          "JHU-CMM": 2,
+          "SIN": 2,
+          "CWRU-BIOCHEM": 1
+        }
+      }
+    },
+    {
+      "id": "q28",
+      "title": "Side effects or microbes",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Finding the dose of a new pain drug where side effects start in rats.",
+        "reason": "drug safety in animals",
+        "points": {
+          "TUF": 2,
+          "GU-PHARM": 2,
+          "BU-PHARM": 2,
+          "SJU-PS": 1
+        }
+      },
+      "B": {
+        "text": "Engineering yeast to make an enzyme used in food or biofuel production.",
+        "reason": "industrial biotechnology",
+        "points": {
+          "SYR": 2,
+          "PENN": 1
+        }
+      }
+    },
+    {
+      "id": "q29",
+      "title": "Committee or crosses",
+      "prompt": "Which sounds more like you?",
+      "A": {
+        "text": "Presenting the latest results to a leadership committee and recommending whether to fund the next stage.",
+        "reason": "leading funding decisions",
+        "points": {
+          "RUT-MBS": 2,
+          "DRX-DDD": 1,
+          "BRA": 1
+        }
+      },
+      "B": {
+        "text": "Breeding fruit flies over generations to see how a trait is passed down.",
+        "reason": "genetics with model organisms",
+        "points": {
+          "FOR-BIO": 2,
+          "NYU-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q30",
+      "title": "Live cells or purity",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Filming proteins as they move around inside living cells under a microscope.",
+        "reason": "live-cell imaging",
+        "points": {
+          "BU-MCBB": 2,
+          "JHU-CMM": 1,
+          "DRX-BIO": 1
+        }
+      },
+      "B": {
+        "text": "Testing each batch of pills with HPLC to confirm purity and the right dose in every tablet.",
+        "reason": "analytical testing of drug products",
+        "points": {
+          "UML-PHARM": 2,
+          "TEM-DD": 1,
+          "LIU-PHARMIP": 1
+        }
+      }
+    },
+    {
+      "id": "q31",
+      "title": "Target or construct",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Reading the research on a disease and choosing which protein a new drug should target.",
+        "reason": "choosing drug targets",
+        "points": {
+          "JHU-AAP": 2,
+          "TEM-DD": 1,
+          "NEU-MEDCHEM": 1
+        }
+      },
+      "B": {
+        "text": "Designing a DNA construct that gets cells to make a protein drug, then checking the protein is right.",
+        "reason": "engineering cells to make proteins",
+        "points": {
+          "BRA": 2,
+          "SYR": 2,
+          "TEM-PSM": 2,
+          "UML-BIO": 2,
+          "DRX-BIO": 2,
+          "NEU-BIO": 2,
+          "PENN": 2,
+          "UMB-BIO": 2,
+          "COL": 2,
+          "GU-BIO": 2
+        }
+      }
+    },
+    {
+      "id": "q32",
+      "title": "Brain or library",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Studying how a drug crosses into the brain and changes nerve signals.",
+        "reason": "neuropharmacology",
+        "points": {
+          "TUF": 2,
+          "BU-PHARM": 1
+        }
+      },
+      "B": {
+        "text": "Making 50 variations on one compound in small parallel reactions.",
+        "reason": "making compound libraries",
+        "points": {
+          "NEU-MEDCHEM": 2,
+          "MCPHS-MEDCHEM": 2,
+          "STEV-CHEMBIO": 2,
+          "NYU-CHEM": 1
+        }
+      }
+    },
+    {
+      "id": "q33",
+      "title": "Interviews or blood markers",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Interviewing doctors and patients to learn what a new therapy needs to offer to be adopted.",
+        "reason": "talking with doctors and patients",
+        "points": {
+          "FOR-BE": 2
+        }
+      },
+      "B": {
+        "text": "Comparing blood from patients and healthy people to find a marker that flags the disease early.",
+        "reason": "finding disease biomarkers",
+        "points": {
+          "SIN": 2,
+          "COL": 2,
+          "UMB-BIO": 1
+        }
+      }
+    },
+    {
+      "id": "q34",
+      "title": "Soil or batch records",
+      "prompt": "Which sounds more like you?",
+      "A": {
+        "text": "Sampling soil and water around the city and identifying which microbes live there from their DNA.",
+        "reason": "environmental microbiology",
+        "points": {
+          "FOR-BIO": 2,
+          "NYU-BIO": 1
+        }
+      },
+      "B": {
+        "text": "Reviewing a factory's batch records to find out why one lot of a drug failed its purity test.",
+        "reason": "investigating manufacturing problems",
+        "points": {
+          "SJU-PS": 2,
+          "TEM-PSM": 1,
+          "LIU-PHARMIP": 1,
+          "UML-PHARM": 1
+        }
+      }
+    },
+    {
+      "id": "q35",
+      "title": "Dose for kids or cell signals",
+      "prompt": "Which job would you rather have for a semester?",
+      "A": {
+        "text": "Working out how a drug's dose should change for children or older adults.",
+        "reason": "adjusting doses for patients",
+        "points": {
+          "GU-PHARM": 2,
+          "NEU-PBS": 1,
+          "SJU-PS": 1
+        }
+      },
+      "B": {
+        "text": "Tracing the chain of signals inside a cell that tells it to divide.",
+        "reason": "cell signaling",
+        "points": {
+          "CWRU-BIOCHEM": 1,
+          "JHU-CMM": 2,
+          "BU-MCBB": 1
+        }
+      }
+    },
+    {
+      "id": "q36",
+      "title": "Product team or mouse model",
+      "prompt": "Which sounds more like you?",
+      "A": {
+        "text": "Turning a science idea into a product plan with a team of scientists and business students.",
+        "reason": "science plus business teamwork",
+        "points": {
+          "BRA": 2,
+          "TEM-PSM": 2,
+          "COL": 1,
+          "GU-BIO": 1
+        }
+      },
+      "B": {
+        "text": "Tracking a disease protein through a mouse model to show a drug hits it in the body.",
+        "reason": "showing a drug works in the body",
+        "points": {
+          "NEU-PBS": 2,
+          "SIN": 1,
+          "TEM-DD": 1
         }
       }
     }

@@ -22,8 +22,8 @@ loads `docs/surveys/biotech-masters.json`. A link without `?s=` shows a message 
 
 Surveys in this repo:
 
-- `biotech-masters`: 12 questions matching 29 master's programs in biotech, pharmacology and drug discovery.
-- `example`: a 2-question template to copy. Its access code is `EXAMPLE1`.
+- `biotech-masters`: 36 questions about the work itself, matching 35 master's programs across 10 program types in biotech, pharmacology, chemistry and drug discovery.
+- `example`: a 3-question template to copy. Its access code is `EXAMPLE1`.
 
 ## How scoring works
 
@@ -54,12 +54,18 @@ You can edit files right on GitHub: open the file, click the pencil icon, then *
 | `intro` | Shown above the first question. |
 | `advisorEmail` | Where the Send button addresses the results. |
 | `accessCodeHash` | Fingerprint of the access code. Set it with `npm run set-code`. |
-| `scoring.minimumMaxPoints` | The floor in the score formula (10 for the biotech survey). |
+| `scoring.minimumMaxPoints` | The floor in the score formula (8 for the biotech survey). |
 | `scoring.showTop` | How many matches to show. |
 | `scoring.reasonsPerMatch` | How many "Why" reasons to show for each match. |
 | `offerings` | The list of things being matched. Each has a short `code`, a `name`, an optional `note` shown under the name, and `active` (set `false` to hide one without deleting it). |
 | `questions` | The A-or-B questions, in order. Each has an `id` (unique, like `q1`), a `title`, a `prompt`, and options `A` and `B`. |
 | `A` / `B` | Each option has `text` (what the student reads), `reason` (a short phrase shown after "Why:" on the results page) and `points` (offering codes and the points this answer gives them, like `{ "TUF": 2, "SIN": 1 }`). |
+
+## Check that every program can come out on top
+
+`npm run winners -- SURVEY-NAME` tries every combination of A and B answers (2 to the power of the number of questions) and reports, for each active program, how many combinations rank it #1 on its own, with no tie, plus one example set of answers. It fails if any program can never come out on top on its own. It needs `gcc` with OpenMP and runs in C because the counts get large: the 36-question biotech survey has about 68.7 billion combinations and took about 16 minutes on 4 cores.
+
+Last result for `biotech-masters` (Dec 15, 2026): PASS. All 34 active programs come out #1 on their own in at least 404 million combinations each. About 16% of all combinations end with a tie at #1; the page then orders tied programs by points, then by name.
 
 ## Access codes
 
@@ -104,4 +110,5 @@ Right now the student sends the results from their own email app. To email resul
 - `docs/scoring.js`: scoring, the results summary and the access code check.
 - `docs/surveys/*.json`: one file per survey.
 - `scripts/check.mjs`, `scripts/set-code.mjs`: helpers for `npm run check` and `npm run set-code`.
+- `scripts/winners/`: the every-combination check behind `npm run winners`.
 - `test/scoring.test.mjs`: tests for the scoring (`npm test`).
