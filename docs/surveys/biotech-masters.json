@@ -43,31 +43,31 @@
     {
       "code": "BIOMED",
       "name": "Biomedical Sciences",
-      "note": "Examples: Johns Hopkins, Mount Sinai",
+      "note": "Examples: Johns Hopkins, Mount Sinai, Drexel",
       "active": true
     },
     {
       "code": "BIOCHEM",
       "name": "Biochemistry and Molecular Biology",
-      "note": "Examples: Case Western, BU",
+      "note": "Examples: Case Western, BU, Brandeis",
       "active": true
     },
     {
       "code": "BIZ",
       "name": "Biotech Business",
-      "note": "Examples: Rutgers, Fordham",
+      "note": "Examples: Rutgers, Fordham, NYU Tandon",
       "active": true
     },
     {
       "code": "BIOLOGY",
       "name": "Biology",
-      "note": "Examples: NYU, Fordham",
+      "note": "Examples: NYU, Fordham, Villanova",
       "active": true
     },
     {
       "code": "CHEM",
       "name": "Chemistry",
-      "note": "Examples: NYU",
+      "note": "Examples: NYU, Rutgers, Drexel",
       "active": true
     }
   ],
