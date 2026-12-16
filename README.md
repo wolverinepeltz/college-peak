@@ -22,7 +22,7 @@ loads `docs/surveys/biotech-masters.json`. A link without `?s=` shows a message 
 
 Surveys in this repo:
 
-- `biotech-masters`: 36 questions about the work itself, matching 35 master's programs across 10 program types in biotech, pharmacology, chemistry and drug discovery.
+- `biotech-masters`: 36 questions about the work itself, matching 10 types of master's programs in biotech, pharmacology, chemistry and drug discovery. Each type comes up in 8 to 17 questions, and each result lists example schools.
 - `example`: a 3-question template to copy. Its access code is `EXAMPLE1`.
 
 ## How scoring works
@@ -63,9 +63,9 @@ You can edit files right on GitHub: open the file, click the pencil icon, then *
 
 ## Check that every program can come out on top
 
-`npm run winners -- SURVEY-NAME` tries every combination of A and B answers (2 to the power of the number of questions) and reports, for each active program, how many combinations rank it #1 on its own, with no tie, plus one example set of answers. It fails if any program can never come out on top on its own. It needs `gcc` with OpenMP and runs in C because the counts get large: the 36-question biotech survey has about 68.7 billion combinations and took about 16 minutes on 4 cores.
+`npm run winners -- SURVEY-NAME` tries every combination of A and B answers (2 to the power of the number of questions) and reports, for each active program, how many combinations rank it #1 on its own, with no tie, plus one example set of answers. It fails if any program can never come out on top on its own. It needs `gcc` with OpenMP and runs in C because the counts get large: the 36-question biotech survey has about 68.7 billion combinations and took about 7 minutes on 4 cores.
 
-Last result for `biotech-masters` (Dec 15, 2026): PASS. All 34 active programs come out #1 on their own in at least 404 million combinations each. About 16% of all combinations end with a tie at #1; the page then orders tied programs by points, then by name.
+Last result for `biotech-masters` (Dec 16, 2026): PASS. All 10 program types come out #1 on their own in at least 3.8 billion combinations each. About 4.7% of all combinations end with a tie at #1; the page then orders tied matches by points, then by name.
 
 ## Access codes
 
