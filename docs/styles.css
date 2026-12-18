@@ -56,16 +56,22 @@ button, .button { font: inherit; cursor: pointer; border-radius: 8px; padding: 1
 .note { margin: 2px 0 0; font-size: 0.95rem; }
 
 /* Priorities page: one column of answers, any number of them */
-.options { display: grid; gap: 12px; }
 .choice.option { min-height: 0; align-items: center; }
 .tag.check { background: #fff; color: var(--accent); border: 2px solid var(--accent); }
 .choice.option[aria-pressed="true"] .tag.check { background: var(--accent); color: #fff; }
 
-/* Priorities page: same text size as the survey, with answers in two columns of equal, shorter boxes so a question fits without scrolling */
-.compact .options { grid-template-columns: 1fr 1fr; gap: 10px; }
-@media (max-width: 600px) { .compact .options { grid-template-columns: 1fr; } }
-.compact .choice.option { width: 100%; min-height: 0; padding: 13px 14px; }
-.compact .intro { margin-bottom: 12px; }
-.compact .prompt { margin-bottom: 14px; }
+/* Priorities page: survey-size question and answer text, answers in two equal columns of short boxes
+   (one column on narrow screens) and tighter spacing, so a whole question fits without scrolling. */
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 700px) { .options { grid-template-columns: minmax(0, 1fr); } }
+.options .choice { width: 100%; min-height: 0; padding: 12px 14px; margin: 0; }
+.compact .wrap { padding-top: 14px; }
+.compact h1 { margin-bottom: 12px; }
+.compact .card { padding-top: 18px; padding-bottom: 16px; }
+.compact .intro { font-size: 1.05rem; line-height: 1.45; margin-bottom: 10px; }
+.compact .progress { margin: 4px 0 2px; }
+.compact #progress-text { margin: 4px 0 6px; }
+.compact h2 { margin: 0 0 4px; }
+.compact .prompt { margin-bottom: 12px; }
 .compact .actions { margin-top: 4px; }
-.compact .link { margin-top: 6px; }
+.compact .link { margin-top: 4px; }
