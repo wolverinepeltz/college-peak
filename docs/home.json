@@ -1,0 +1,17 @@
+{
+  "brand": "College Peak Advisors",
+  "title": "Surveys",
+  "intro": "Pick the survey your advisor asked you to take. Each one asks for the access code your advisor gave you.",
+  "surveys": [
+    {
+      "title": "Program Match Survey",
+      "description": "39 quick A-or-B questions about the kind of work you would enjoy, matched to 11 types of master's programs.",
+      "link": "?s=biotech-masters"
+    },
+    {
+      "title": "What Matters in a Master's Program",
+      "description": "11 questions about lab work, research areas, length, location, cost and more.",
+      "link": "priorities.html?s=masters-priorities"
+    }
+  ]
+}

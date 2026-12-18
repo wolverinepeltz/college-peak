@@ -76,3 +76,9 @@ button, .button { font: inherit; cursor: pointer; border-radius: 8px; padding: 1
 .compact .prompt { margin-bottom: 12px; }
 .compact .actions { margin-top: 4px; }
 .compact .link { margin-top: 4px; }
+
+/* Home page: one card per survey */
+.home-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.home-title { font-size: clamp(1.3rem, 2vw, 1.7rem); font-weight: 700; color: var(--accent); text-decoration: none; }
+.home-title:hover, .home-title:focus-visible { text-decoration: underline; }
+.home-desc { margin: 6px 0 0; font-size: clamp(1.05rem, 1.5vw, 1.3rem); line-height: 1.45; color: var(--ink); }

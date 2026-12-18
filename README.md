@@ -25,6 +25,16 @@ Surveys in this repo:
 - `biotech-masters`: 39 questions about the work itself, matching 11 types of master's programs in biotech, bioengineering, pharmacology, chemistry and drug discovery. Each result lists example schools.
 - `example`: a 3-question template to copy. Its access code is `EXAMPLE1`.
 
+## Home page
+
+The site root, with no `?s=` in the link, is a home page that lists the surveys in `docs/home.json`:
+
+```
+https://<your-username>.github.io/college-peak/
+```
+
+To add a survey to it, add an entry to `surveys` in `docs/home.json` with a `title`, a short `description` and its `link`, either `?s=FILE-NAME` for a match survey or `priorities.html?s=FILE-NAME` for a priorities page. Never put an access code in a home page link, since the home page is public. Each link opens to its code screen. `npm test` checks that every link points to a file that exists.
+
 ## How scoring works
 
 - Each answer gives points to the matches where that kind of work or setting is possible. The convention is 2 where it's central and 1 where it's available but not the focus, but any whole number works.

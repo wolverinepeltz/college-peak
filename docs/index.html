@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Match Survey</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <main class="wrap">
@@ -13,6 +13,12 @@
       <p id="brand" class="brand" hidden></p>
       <h1 id="title">Match Survey</h1>
     </header>
+
+    <!-- 0. Home page, shown when the link has no ?s= -->
+    <section id="screen-home" hidden>
+      <p id="home-intro" class="intro"></p>
+      <ul id="home-list" class="home-list"></ul>
+    </section>
 
     <!-- 1. Access code -->
     <section id="screen-code" class="card">
@@ -66,6 +72,6 @@
 
     <p id="load-error" class="error" role="alert" hidden></p>
   </main>
-  <script type="module" src="app.js"></script>
+  <script type="module" src="app.js?v=6"></script>
 </body>
 </html>

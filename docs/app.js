@@ -28,7 +28,7 @@ function loadFailed(message) {
 async function load() {
   const name = surveyName();
   if (!name) {
-    loadFailed("This link is missing the survey name. Please use the full link your advisor sent you.");
+    await showHome();
     return;
   }
   try {
@@ -48,6 +48,47 @@ async function load() {
   } catch (err) {
     console.error(err);
     loadFailed("The survey didn't load. Refresh the page to try again.");
+  }
+}
+
+// 0. Home page: the site root, with no ?s=, lists the surveys in home.json.
+// Links must be this site's own survey links, like ?s=name or priorities.html?s=name.
+const HOME_LINK = /^(\?s=|priorities\.html\?s=)[a-z0-9-]+$/;
+
+async function showHome() {
+  $("screen-code").hidden = true;
+  try {
+    const res = await fetch("home.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(`home.json: ${res.status}`);
+    const home = await res.json();
+    $("title").textContent = home.title || "Surveys";
+    document.title = home.brand ? `${home.brand} ${home.title || "Surveys"}` : home.title || "Surveys";
+    $("brand").textContent = home.brand || "";
+    $("brand").hidden = !home.brand;
+    $("home-intro").textContent = home.intro || "";
+    const list = $("home-list");
+    list.replaceChildren();
+    for (const item of home.surveys || []) {
+      if (!item.title || !HOME_LINK.test(item.link || "")) continue;
+      const li = document.createElement("li");
+      li.className = "card";
+      const a = document.createElement("a");
+      a.href = item.link;
+      a.className = "home-title";
+      a.textContent = item.title;
+      li.append(a);
+      if (item.description) {
+        const p = document.createElement("p");
+        p.className = "home-desc";
+        p.textContent = item.description;
+        li.append(p);
+      }
+      list.append(li);
+    }
+    $("screen-home").hidden = false;
+  } catch (err) {
+    console.error(err);
+    loadFailed("This link is missing the survey name. Please use the full link your advisor sent you.");
   }
 }
 
