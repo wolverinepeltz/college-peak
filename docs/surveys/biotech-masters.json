@@ -13,7 +13,7 @@
     {
       "code": "DDD",
       "name": "Drug Discovery and Development",
-      "note": "Examples: Drexel, Temple",
+      "note": "Examples: Temple, Rutgers, Drexel",
       "active": true
     },
     {
@@ -31,49 +31,49 @@
     {
       "code": "PHARMSCI",
       "name": "Pharmaceutical Sciences and Drug Delivery",
-      "note": "Examples: Northeastern, Temple, UMass Lowell, Rutgers, LIU, St. John's",
+      "note": "Examples: Rutgers, Temple, Northeastern, St. John's",
       "active": true
     },
     {
       "code": "BIOTECH",
       "name": "Biotechnology",
-      "note": "Examples: Columbia, Penn, Northeastern, Drexel, Johns Hopkins, Brandeis, Syracuse and more",
+      "note": "Examples: Penn, Columbia, Northeastern, Drexel",
       "active": true
     },
     {
       "code": "BIOMED",
       "name": "Biomedical Sciences",
-      "note": "Examples: Mount Sinai, Temple, Drexel, Johns Hopkins",
+      "note": "Examples: Johns Hopkins, Mount Sinai, Tufts, Temple, Drexel",
       "active": true
     },
     {
       "code": "BIOCHEM",
       "name": "Biochemistry and Molecular Biology",
-      "note": "Examples: BU, Drexel, Johns Hopkins, Brandeis",
+      "note": "Examples: Johns Hopkins, BU, Brandeis, Drexel",
       "active": true
     },
     {
       "code": "BIZ",
       "name": "Biotech Business",
-      "note": "Examples: Fordham, Johns Hopkins, NYU Tandon, Rutgers",
+      "note": "Examples: Johns Hopkins, NYU Tandon, Rutgers, Fordham",
       "active": true
     },
     {
       "code": "BIOLOGY",
       "name": "Biology",
-      "note": "Examples: NYU, Fordham, BU, Temple, Drexel, UMass Boston, Syracuse and more",
+      "note": "Examples: NYU, BU, Syracuse, Temple, Drexel",
       "active": true
     },
     {
       "code": "CHEM",
       "name": "Chemistry",
-      "note": "Examples: NYU, Penn, Syracuse, Rutgers, Drexel",
+      "note": "Examples: Penn, NYU, Rutgers, Syracuse, Drexel",
       "active": true
     },
     {
       "code": "BIOENG",
       "name": "Bioengineering",
-      "note": "Examples: Penn, Drexel, Columbia, Northeastern",
+      "note": "Examples: Johns Hopkins, Penn, BU, Drexel, Temple",
       "active": true
     }
   ],
