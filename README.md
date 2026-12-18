@@ -67,6 +67,28 @@ You can edit files right on GitHub: open the file, click the pencil icon, then *
 
 Last result for `biotech-masters` (Dec 18, 2026): PASS. All 11 program types come out #1 on their own in at least 25.8 billion combinations each. About 5.3% of all combinations end with a tie at #1; the page then orders tied matches by points, then by name.
 
+## Priorities pages
+
+A priorities page is a separate, standalone page that asks what a student wants from a program, beyond the work itself, such as a thesis, length, location or cost. It doesn't score anything. The student answers, enters their email and sends their answers to you, the same way as the match survey.
+
+Each page is a file in `docs/priorities/`, and its link is `priorities.html?s=FILE-NAME`, for example:
+
+```
+https://<your-username>.github.io/college-peak/priorities.html?s=masters-priorities
+```
+
+It uses the same access-code gate, and a link can carry the code with `&code=`. Its fields are `title`, `brand`, `intro`, `advisorEmail`, `accessCodeHash`, `ratingScale` and `questions`. Each question has an `id`, a `title`, a `prompt` and a `type`:
+
+- `single`: pick one of its `options`. The page moves on as soon as one is picked.
+- `multi`: pick any number of its `options`, then press Next.
+- `rate`: pick one level from `ratingScale`, such as Not important, Somewhat important or Very important.
+
+`npm test` checks every file in `docs/priorities/`. There's no set-code script for these files yet, so copy the `accessCodeHash` from a survey file that uses the same code.
+
+Pages in this repo:
+
+- `masters-priorities`: 10 questions on what matters in a master's program. It uses the same access code as `biotech-masters`.
+
 ## Access codes
 
 Each survey has its own access code. The code itself isn't stored, only its SHA-256 fingerprint (`accessCodeHash`). To set or change one, run this and commit the updated survey file:

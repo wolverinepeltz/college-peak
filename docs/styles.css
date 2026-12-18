@@ -54,3 +54,9 @@ button, .button { font: inherit; cursor: pointer; border-radius: 8px; padding: 1
 .why { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .note { margin: 2px 0 0; font-size: 0.95rem; }
+
+/* Priorities page: one column of answers, any number of them */
+.options { display: grid; gap: 12px; }
+.choice.option { min-height: 0; align-items: center; }
+.tag.check { background: #fff; color: var(--accent); border: 2px solid var(--accent); }
+.choice.option[aria-pressed="true"] .tag.check { background: var(--accent); color: #fff; }

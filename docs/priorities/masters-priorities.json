@@ -1,0 +1,113 @@
+{
+  "title": "What Matters in a Master's Program",
+  "brand": "College Peak Advisors",
+  "intro": "10 quick questions about what you want from a master's program, beyond the science itself. Some ask you to pick one answer, some let you pick several, and some ask how important something is. There are no wrong answers. When you finish, you can send your answers to your advisor.",
+  "advisorEmail": "chris@collegepeak.net",
+  "accessCodeHash": "6358d9b37d27cb28bd52f270183844ba1625cb264a8e28de80a0e41157af3ccd",
+  "ratingScale": ["Not important", "Somewhat important", "Very important"],
+  "questions": [
+    {
+      "id": "thesis",
+      "type": "single",
+      "title": "Research thesis",
+      "prompt": "Would you want to do your own research project in a lab and write a thesis about it?",
+      "options": [
+        "Yes, a research thesis is a must",
+        "I'd like the option, but it isn't required",
+        "I'd rather take courses and do a shorter project",
+        "I'm not sure yet"
+      ]
+    },
+    {
+      "id": "lab-time",
+      "type": "single",
+      "title": "Time in the lab",
+      "prompt": "How much of your week do you want to spend doing hands-on lab work?",
+      "options": [
+        "Most of it, doing research at the bench",
+        "About half, with classes the rest of the time",
+        "Some lab classes, but mostly coursework",
+        "Little or none"
+      ]
+    },
+    {
+      "id": "next-step",
+      "type": "multi",
+      "title": "After the master's",
+      "prompt": "What might you do after the master's? Pick all that apply.",
+      "options": [
+        "Go on to a PhD",
+        "Go to medical school or another health program",
+        "Work in an industry lab",
+        "Work in industry outside the lab, like business, regulatory or project management",
+        "I'm not sure yet"
+      ]
+    },
+    {
+      "id": "industry",
+      "type": "rate",
+      "title": "Industry experience",
+      "prompt": "How important is a co-op, internship or practicum with a company built into the program?"
+    },
+    {
+      "id": "medical-setting",
+      "type": "rate",
+      "title": "Medical setting",
+      "prompt": "How important is doing research inside a medical school or hospital, close to patient care?"
+    },
+    {
+      "id": "length",
+      "type": "single",
+      "title": "Program length",
+      "prompt": "How long would you like the program to take?",
+      "options": [
+        "About 1 year",
+        "About 1.5 years",
+        "About 2 years",
+        "Whatever the best program takes"
+      ]
+    },
+    {
+      "id": "cities",
+      "type": "multi",
+      "title": "Location",
+      "prompt": "Which cities would you be happy living in? Pick all that apply.",
+      "options": [
+        "Boston",
+        "New York City",
+        "Philadelphia",
+        "Baltimore",
+        "Somewhere else on the East Coast",
+        "Location doesn't matter to me"
+      ]
+    },
+    {
+      "id": "cost",
+      "type": "single",
+      "title": "Cost",
+      "prompt": "How much should total cost factor into the choice?",
+      "options": [
+        "It's one of the biggest factors",
+        "It matters, but fit comes first",
+        "It isn't a big factor"
+      ]
+    },
+    {
+      "id": "business",
+      "type": "rate",
+      "title": "Business courses",
+      "prompt": "How important are courses in business, regulation or leadership alongside the science?"
+    },
+    {
+      "id": "size",
+      "type": "single",
+      "title": "Program size",
+      "prompt": "Which kind of program sounds better to you?",
+      "options": [
+        "A small group, with a faculty advisor who knows me well",
+        "A large program, with lots of courses to choose from",
+        "No preference"
+      ]
+    }
+  ]
+}
