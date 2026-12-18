@@ -1,5 +1,5 @@
 {
-  "name": "program-match-survey",
+  "name": "college-peak",
   "private": true,
   "type": "module",
   "description": "A-or-B program match survey, served as a static site from the docs folder.",

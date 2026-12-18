@@ -15,7 +15,7 @@ The flow is:
 Each survey is a file in `docs/surveys/`, and its link uses the file name:
 
 ```
-https://<your-username>.github.io/program-match-survey/?s=biotech-masters
+https://<your-username>.github.io/college-peak/?s=biotech-masters
 ```
 
 loads `docs/surveys/biotech-masters.json`. A link without `?s=` shows a message asking for the full link.
@@ -82,7 +82,7 @@ This is a light gate, not real security. GitHub Pages serves the page files and 
 1. On GitHub Free, Pages only works for a **public** repo. On GitHub Pro (or a paid organization plan) it also works for a private one. To make it public: **Settings > General > Danger Zone > Change repository visibility > Public**.
 2. Go to **Settings > Pages**.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**, **Branch** to `main` and the folder to `/docs`. Click **Save**.
-4. After a minute or two, the page shows the site's address, usually `https://<your-username>.github.io/program-match-survey/`.
+4. After a minute or two, the page shows the site's address, usually `https://<your-username>.github.io/college-peak/`.
 5. Add `?s=biotech-masters` to that address, enter the code, and take the survey once to check it.
 
 The page tells search engines not to index it, but anyone with the link can open it.
