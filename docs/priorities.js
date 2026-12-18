@@ -243,5 +243,12 @@ $("restart").addEventListener("click", () => {
   show("screen-questions");
 });
 
+$("home-link").hidden = false;
+// Link back to the home page. Answers aren't saved, so ask first when a survey is part way done.
+$("home-link").addEventListener("click", (e) => {
+  const started = Object.keys(answers).length > 0 && $("screen-results").hidden;
+  if (started && !window.confirm("Go back to all surveys? Your answers so far won't be saved.")) e.preventDefault();
+});
+
 setUpForget($("forget"));
 load().then(codeFromLink);

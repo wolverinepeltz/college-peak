@@ -32,6 +32,7 @@ async function load() {
     await showHome();
     return;
   }
+  $("home-link").hidden = false;
   try {
     const res = await fetch(`surveys/${name}.json`, { cache: "no-store" });
     if (!res.ok) {
@@ -263,6 +264,12 @@ $("restart").addEventListener("click", () => {
   $("copy-note").textContent = "";
   renderQuestion();
   show("screen-questions");
+});
+
+// Link back to the home page. Answers aren't saved, so ask first when a survey is part way done.
+$("home-link").addEventListener("click", (e) => {
+  const started = Object.keys(answers).length > 0 && $("screen-results").hidden;
+  if (started && !window.confirm("Go back to all surveys? Your answers so far won't be saved.")) e.preventDefault();
 });
 
 setUpForget($("forget"));
