@@ -1,7 +1,7 @@
 {
   "title": "Program Match Survey",
   "brand": "College Peak Advisors",
-  "intro": "36 quick questions about the kind of work you would enjoy. Each one shows two kinds of work. Pick the one that sounds more like you, even if both sound good. There are no wrong answers. When you finish, you will see the kinds of master's programs that match you best and can send your results to your advisor.",
+  "intro": "39 quick questions about the kind of work you would enjoy. Each one shows two kinds of work. Pick the one that sounds more like you, even if both sound good. There are no wrong answers. When you finish, you will see the kinds of master's programs that match you best and can send your results to your advisor.",
   "advisorEmail": "chris@collegepeak.net",
   "accessCodeHash": "6358d9b37d27cb28bd52f270183844ba1625cb264a8e28de80a0e41157af3ccd",
   "scoring": {
@@ -13,7 +13,7 @@
     {
       "code": "DDD",
       "name": "Drug Discovery and Development",
-      "note": "Examples: Drexel, Temple, Case Western",
+      "note": "Examples: Drexel, Temple",
       "active": true
     },
     {
@@ -49,7 +49,7 @@
     {
       "code": "BIOCHEM",
       "name": "Biochemistry and Molecular Biology",
-      "note": "Examples: BU, Drexel, Johns Hopkins, Brandeis, Case Western",
+      "note": "Examples: BU, Drexel, Johns Hopkins, Brandeis",
       "active": true
     },
     {
@@ -68,6 +68,12 @@
       "code": "CHEM",
       "name": "Chemistry",
       "note": "Examples: NYU, Penn, Syracuse, Rutgers, Drexel",
+      "active": true
+    },
+    {
+      "code": "BIOENG",
+      "name": "Bioengineering",
+      "note": "Examples: Penn, Drexel, Columbia, Northeastern",
       "active": true
     }
   ],
@@ -121,7 +127,8 @@
         "text": "Running a bioreactor full of cells that make an antibody drug, tuning feed and temperature to raise the yield.",
         "reason": "growing cells to make a biologic drug",
         "points": {
-          "BIOTECH": 2
+          "BIOTECH": 2,
+          "BIOENG": 1
         }
       },
       "B": {
@@ -223,7 +230,8 @@
         "text": "Packing a drug into tiny particles that release it slowly over a week.",
         "reason": "nanoparticle drug delivery",
         "points": {
-          "PHARMSCI": 2
+          "PHARMSCI": 2,
+          "BIOENG": 1
         }
       },
       "B": {
@@ -415,7 +423,8 @@
         "reason": "scaling up manufacturing",
         "points": {
           "PHARMSCI": 2,
-          "BIOTECH": 1
+          "BIOTECH": 1,
+          "BIOENG": 1
         }
       }
     },
@@ -498,7 +507,8 @@
         "reason": "organoid disease models",
         "points": {
           "BIOMED": 2,
-          "BIOTECH": 1
+          "BIOTECH": 1,
+          "BIOENG": 1
         }
       }
     },
@@ -594,7 +604,8 @@
         "text": "Designing a skin patch or inhaler that delivers a drug without a needle.",
         "reason": "designing new dosage forms",
         "points": {
-          "PHARMSCI": 2
+          "PHARMSCI": 2,
+          "BIOENG": 1
         }
       },
       "B": {
@@ -809,6 +820,64 @@
           "PHARMACOL": 2,
           "BIOMED": 1,
           "DDD": 1
+        }
+      }
+    },
+    {
+      "id": "q37",
+      "title": "Scaffold or frogs",
+      "prompt": "Which project would you pick?",
+      "A": {
+        "text": "Building a 3D-printed scaffold that helps new cartilage grow back in the right shape.",
+        "reason": "engineering tissue to regrow",
+        "points": {
+          "BIOENG": 2
+        }
+      },
+      "B": {
+        "text": "Surveying which frog species still breed along a river and why some have disappeared.",
+        "reason": "studying why species disappear",
+        "points": {
+          "BIOLOGY": 2
+        }
+      }
+    },
+    {
+      "id": "q38",
+      "title": "Chip or catalyst",
+      "prompt": "Which would you rather spend a week doing?",
+      "A": {
+        "text": "Designing a palm-sized chip with tiny channels that pulls cancer cells out of a drop of blood.",
+        "reason": "designing a device that sorts cells",
+        "points": {
+          "BIOENG": 2,
+          "BIOTECH": 1
+        }
+      },
+      "B": {
+        "text": "Finding a metal catalyst that makes a drug ingredient with half the waste.",
+        "reason": "making chemistry cleaner",
+        "points": {
+          "CHEM": 2
+        }
+      }
+    },
+    {
+      "id": "q39",
+      "title": "Model or unravel",
+      "prompt": "Which sounds more like you?",
+      "A": {
+        "text": "Writing a computer model of blood flow through a narrowed artery, then testing stent designs in it.",
+        "reason": "modeling the body to design a device",
+        "points": {
+          "BIOENG": 2
+        }
+      },
+      "B": {
+        "text": "Testing which mutations make an enzyme fall apart at body temperature.",
+        "reason": "studying what makes proteins unstable",
+        "points": {
+          "BIOCHEM": 2
         }
       }
     }

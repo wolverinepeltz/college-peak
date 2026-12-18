@@ -15,15 +15,15 @@ test("every survey file has no problems", () => {
   }
 });
 
-test("biotech-masters has 36 questions and 10 program types", () => {
-  assert.equal(survey.questions.length, 36);
-  assert.equal(survey.offerings.length, 10);
+test("biotech-masters has 39 questions and 11 program types", () => {
+  assert.equal(survey.questions.length, 39);
+  assert.equal(survey.offerings.length, 11);
 });
 
 test("max points match the scoring map", () => {
   const expected = {
-    DDD: 24, PHARMACOL: 24, MEDCHEM: 20, PHARMSCI: 20, BIOTECH: 28,
-    BIOMED: 23, BIOCHEM: 18, BIZ: 19, BIOLOGY: 14, CHEM: 13,
+    DDD: 24, PHARMACOL: 24, MEDCHEM: 20, PHARMSCI: 20, BIOTECH: 29,
+    BIOMED: 23, BIOCHEM: 20, BIZ: 19, BIOLOGY: 16, CHEM: 15, BIOENG: 11,
   };
   for (const [code, max] of Object.entries(expected)) assert.equal(maxPoints(survey, code), max, code);
 });
@@ -40,8 +40,8 @@ test("scores use points / max(max points, floor)", () => {
   // Pharmacology, all A: 14 of 24 points.
   assert.equal(byCode.PHARMACOL.points, 14);
   assert.equal(byCode.PHARMACOL.percent, 58);
-  // Biology, all A: 2 of 14 points.
-  assert.equal(byCode.BIOLOGY.percent, 14);
+  // Biology, all A: 2 of 16 points.
+  assert.equal(byCode.BIOLOGY.percent, 13);
   // A floor above max points lowers the score: Biology 2 of 30.
   const floored = structuredClone(survey);
   floored.scoring.minimumMaxPoints = 30;
