@@ -52,6 +52,14 @@ async function load() {
 }
 
 // 1. Access code. This is a light gate: the code's fingerprint is in survey.json.
+function startSurvey() {
+  $("code-error").hidden = true;
+  answers = {};
+  index = 0;
+  renderQuestion();
+  show("screen-questions");
+}
+
 $("code-form").addEventListener("submit", async (e) => {
   e.preventDefault();
   if (!survey) return;
@@ -61,12 +69,21 @@ $("code-form").addEventListener("submit", async (e) => {
     $("code-error").hidden = false;
     return;
   }
-  $("code-error").hidden = true;
-  answers = {};
-  index = 0;
-  renderQuestion();
-  show("screen-questions");
+  startSurvey();
 });
+
+// A link can carry the code, like ?s=biotech-masters&code=ABC123. A matching code skips the code screen.
+async function codeFromLink() {
+  const code = new URLSearchParams(window.location.search).get("code");
+  if (!survey || !code) return;
+  if ((await hashCode(code)) === survey.accessCodeHash) {
+    startSurvey();
+  } else {
+    $("code-input").value = code;
+    $("code-error").textContent = "The code in this link didn't work. Check it and try again.";
+    $("code-error").hidden = false;
+  }
+}
 
 // 2. Questions
 function renderQuestion() {
@@ -197,4 +214,4 @@ $("restart").addEventListener("click", () => {
   show("screen-questions");
 });
 
-load();
+load().then(codeFromLink);

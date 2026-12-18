@@ -75,6 +75,8 @@ Each survey has its own access code. The code itself isn't stored, only its SHA-
 npm run set-code -- biotech-masters NEWCODE
 ```
 
+To skip the code screen, add the code to the link: `?s=biotech-masters&code=NEWCODE`. Anyone with that link gets in, so share it only with the student.
+
 This is a light gate, not real security. GitHub Pages serves the page files and the survey files publicly, so anyone who finds a survey file can read its questions and scoring. The code only stops someone who stumbles on the link from taking the survey. Keep student names and personal details out of this repo and the survey files.
 
 ## Turning on GitHub Pages
