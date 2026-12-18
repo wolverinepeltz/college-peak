@@ -1,4 +1,5 @@
 import { checkAnswers, hashCode, summaryText, topMatches, validateSurvey } from "./scoring.js";
+import { isRemembered, remember, setUpForget } from "./access.js";
 
 const $ = (id) => document.getElementById(id);
 const screens = ["screen-code", "screen-questions", "screen-email", "screen-results"];
@@ -110,14 +111,23 @@ $("code-form").addEventListener("submit", async (e) => {
     $("code-error").hidden = false;
     return;
   }
+  remember(survey.accessCodeHash);
+  $("forget").hidden = false;
   startSurvey();
 });
 
 // A link can carry the code, like ?s=biotech-masters&code=ABC123. A matching code skips the code screen.
+// A code entered once in this browser is remembered, so the code screen is skipped on later visits.
 async function codeFromLink() {
+  if (!survey) return;
   const code = new URLSearchParams(window.location.search).get("code");
-  if (!survey || !code) return;
+  if (!code) {
+    if (isRemembered(survey.accessCodeHash)) startSurvey();
+    return;
+  }
   if ((await hashCode(code)) === survey.accessCodeHash) {
+    remember(survey.accessCodeHash);
+    $("forget").hidden = false;
     startSurvey();
   } else {
     $("code-input").value = code;
@@ -255,4 +265,5 @@ $("restart").addEventListener("click", () => {
   show("screen-questions");
 });
 
+setUpForget($("forget"));
 load().then(codeFromLink);

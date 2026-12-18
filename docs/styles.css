@@ -82,3 +82,7 @@ button, .button { font: inherit; cursor: pointer; border-radius: 8px; padding: 1
 .home-title { font-size: clamp(1.3rem, 2vw, 1.7rem); font-weight: 700; color: var(--accent); text-decoration: none; }
 .home-title:hover, .home-title:focus-visible { text-decoration: underline; }
 .home-desc { margin: 6px 0 0; font-size: clamp(1.05rem, 1.5vw, 1.3rem); line-height: 1.45; color: var(--ink); }
+
+/* Footer link that clears remembered codes from this browser */
+.footer { margin: 20px 0 0; text-align: center; }
+.footer .link { color: var(--muted); font-size: 0.95rem; }

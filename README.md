@@ -109,6 +109,8 @@ npm run set-code -- biotech-masters NEWCODE
 
 To skip the code screen, add the code to the link: `?s=biotech-masters&code=NEWCODE`. Anyone with that link gets in, so share it only with the student.
 
+Once someone enters a correct code, or opens a link with the right code, that browser remembers it and skips the code screen on later visits, for every survey that uses the same code. It keeps the code's fingerprint, not the code. A **Forget this device** link at the bottom of each page clears it, for example on a shared computer.
+
 This is a light gate, not real security. GitHub Pages serves the page files and the survey files publicly, so anyone who finds a survey file can read its questions and scoring. The code only stops someone who stumbles on the link from taking the survey. Keep student names and personal details out of this repo and the survey files.
 
 ## Turning on GitHub Pages

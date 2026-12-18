@@ -1,4 +1,5 @@
 import { hashCode } from "./scoring.js";
+import { isRemembered, remember, setUpForget } from "./access.js";
 import { isAnswered, optionsFor, summaryText, validatePriorities } from "./priorities-core.js";
 
 const $ = (id) => document.getElementById(id);
@@ -70,13 +71,21 @@ $("code-form").addEventListener("submit", async (e) => {
     $("code-error").hidden = false;
     return;
   }
+  remember(data.accessCodeHash);
+  $("forget").hidden = false;
   start();
 });
 
 async function codeFromLink() {
+  if (!data) return;
   const code = new URLSearchParams(window.location.search).get("code");
-  if (!data || !code) return;
+  if (!code) {
+    if (isRemembered(data.accessCodeHash)) start();
+    return;
+  }
   if ((await hashCode(code)) === data.accessCodeHash) {
+    remember(data.accessCodeHash);
+    $("forget").hidden = false;
     start();
   } else {
     $("code-input").value = code;
@@ -234,4 +243,5 @@ $("restart").addEventListener("click", () => {
   show("screen-questions");
 });
 
+setUpForget($("forget"));
 load().then(codeFromLink);
