@@ -31,43 +31,43 @@
     {
       "code": "PHARMSCI",
       "name": "Pharmaceutical Sciences and Drug Delivery",
-      "note": "Examples: Northeastern, UMass Lowell, Rutgers, Temple, LIU, St. John's",
+      "note": "Examples: Northeastern, Temple, UMass Lowell, Rutgers, LIU, St. John's",
       "active": true
     },
     {
       "code": "BIOTECH",
       "name": "Biotechnology",
-      "note": "Examples: Brandeis, Syracuse, Penn, Columbia, Northeastern, Johns Hopkins, Georgetown and more",
+      "note": "Examples: Columbia, Penn, Northeastern, Drexel, Johns Hopkins, Brandeis, Syracuse and more",
       "active": true
     },
     {
       "code": "BIOMED",
       "name": "Biomedical Sciences",
-      "note": "Examples: Johns Hopkins, Mount Sinai, Drexel",
+      "note": "Examples: Mount Sinai, Temple, Drexel, Johns Hopkins",
       "active": true
     },
     {
       "code": "BIOCHEM",
       "name": "Biochemistry and Molecular Biology",
-      "note": "Examples: Case Western, BU, Brandeis",
+      "note": "Examples: BU, Drexel, Johns Hopkins, Brandeis, Case Western",
       "active": true
     },
     {
       "code": "BIZ",
       "name": "Biotech Business",
-      "note": "Examples: Rutgers, Fordham, NYU Tandon",
+      "note": "Examples: Fordham, Johns Hopkins, NYU Tandon, Rutgers",
       "active": true
     },
     {
       "code": "BIOLOGY",
       "name": "Biology",
-      "note": "Examples: NYU, Fordham, Villanova",
+      "note": "Examples: NYU, Fordham, BU, Temple, Drexel, UMass Boston, Syracuse and more",
       "active": true
     },
     {
       "code": "CHEM",
       "name": "Chemistry",
-      "note": "Examples: NYU, Rutgers, Drexel",
+      "note": "Examples: NYU, Penn, Syracuse, Rutgers, Drexel",
       "active": true
     }
   ],
