@@ -1,33 +1,40 @@
 {
   "title": "What Matters in a Master's Program",
   "brand": "College Peak Advisors",
-  "intro": "10 quick questions about what you want from a master's program, beyond the science itself. Some ask you to pick one answer, some let you pick several, and some ask how important something is. There are no wrong answers. When you finish, you can send your answers to your advisor.",
+  "intro": "11 quick questions about what you want from a master's program, beyond the science itself. Some ask you to pick one answer, some let you pick several, and some ask how important something is. There are no wrong answers. When you finish, you can send your answers to your advisor.",
   "advisorEmail": "chris@collegepeak.net",
   "accessCodeHash": "6358d9b37d27cb28bd52f270183844ba1625cb264a8e28de80a0e41157af3ccd",
-  "ratingScale": ["Not important", "Somewhat important", "Very important"],
+  "ratingScale": [
+    "Not important",
+    "Somewhat important",
+    "Very important"
+  ],
   "questions": [
     {
-      "id": "thesis",
+      "id": "lab-work",
       "type": "single",
-      "title": "Research thesis",
-      "prompt": "Would you want to do your own research project in a lab and write a thesis about it?",
+      "title": "Lab work and research",
+      "prompt": "How much lab work do you want in the program?",
       "options": [
-        "Yes, a research thesis is a must",
-        "I'd like the option, but it isn't required",
-        "I'd rather take courses and do a shorter project",
-        "I'm not sure yet"
+        "A research thesis in a lab",
+        "A lab project or practicum",
+        "Lab courses only",
+        "Little or no lab work"
       ]
     },
     {
-      "id": "lab-time",
-      "type": "single",
-      "title": "Time in the lab",
-      "prompt": "How much of your week do you want to spend doing hands-on lab work?",
+      "id": "research-areas",
+      "type": "multi",
+      "max": 3,
+      "title": "Research areas",
+      "prompt": "Which research areas interest you most? Pick up to 3.",
       "options": [
-        "Most of it, doing research at the bench",
-        "About half, with classes the rest of the time",
-        "Some lab classes, but mostly coursework",
-        "Little or none"
+        "Cancer",
+        "Immunology and infection",
+        "Neuroscience",
+        "Drug design and delivery",
+        "Genetics and gene therapy",
+        "Engineering and devices"
       ]
     },
     {
@@ -68,18 +75,42 @@
       ]
     },
     {
-      "id": "cities",
+      "id": "format",
+      "type": "single",
+      "title": "Part-time or online",
+      "prompt": "Would you consider a part-time or online program?",
+      "options": [
+        "No, full-time and in person only",
+        "Yes, part-time",
+        "Yes, online or hybrid",
+        "Yes, either one"
+      ]
+    },
+    {
+      "id": "location",
       "type": "multi",
       "title": "Location",
-      "prompt": "Which cities would you be happy living in? Pick all that apply.",
+      "prompt": "Which East Coast states would you be happy living in? Pick all that apply.",
       "options": [
-        "Boston",
-        "New York City",
-        "Philadelphia",
-        "Baltimore",
-        "Somewhere else on the East Coast",
-        "Location doesn't matter to me"
-      ]
+        "Maine",
+        "New Hampshire",
+        "Massachusetts",
+        "Rhode Island",
+        "Connecticut",
+        "New York",
+        "New Jersey",
+        "Pennsylvania",
+        "Delaware",
+        "Maryland",
+        "Washington, DC",
+        "Virginia",
+        "North Carolina",
+        "South Carolina",
+        "Georgia",
+        "Florida",
+        "Doesn't matter"
+      ],
+      "columns": 3
     },
     {
       "id": "cost",
@@ -93,21 +124,21 @@
       ]
     },
     {
+      "id": "reach",
+      "type": "single",
+      "title": "Reach and likely programs",
+      "prompt": "How should your list balance reach programs and programs you're likely to get into?",
+      "options": [
+        "Mostly reach programs, even if it's a gamble",
+        "An even mix of reach, target and likely programs",
+        "Mostly programs I'm likely to get into"
+      ]
+    },
+    {
       "id": "business",
       "type": "rate",
       "title": "Business courses",
       "prompt": "How important are courses in business, regulation or leadership alongside the science?"
-    },
-    {
-      "id": "size",
-      "type": "single",
-      "title": "Program size",
-      "prompt": "Which kind of program sounds better to you?",
-      "options": [
-        "A small group, with a faculty advisor who knows me well",
-        "A large program, with lots of courses to choose from",
-        "No preference"
-      ]
     }
   ]
 }

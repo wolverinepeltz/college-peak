@@ -34,3 +34,11 @@ test("bad question type is caught", () => {
   const bad = { title: "T", advisorEmail: "a", accessCodeHash: "x", questions: [{ id: "q", type: "scale", title: "t", prompt: "p", options: ["a", "b"] }] };
   assert.ok(validatePriorities(bad).length > 0);
 });
+
+test("max only on multi", () => {
+  const base = { title: "T", advisorEmail: "a", accessCodeHash: "x", questions: [] };
+  const ok = { ...base, questions: [{ id: "m", type: "multi", max: 2, title: "t", prompt: "p", options: ["a", "b", "c"] }] };
+  const bad = { ...base, questions: [{ id: "s", type: "single", max: 2, title: "t", prompt: "p", options: ["a", "b"] }] };
+  assert.deepEqual(validatePriorities(ok), []);
+  assert.ok(validatePriorities(bad).length > 0);
+});

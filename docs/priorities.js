@@ -107,6 +107,7 @@ function renderQuestion() {
   $("q-error").hidden = true;
   const box = $("options");
   box.replaceChildren();
+  box.classList.toggle("cols-3", q.columns === 3);
   optionsFor(data, q).forEach((text, i) => {
     const btn = document.createElement("button");
     btn.type = "button";
@@ -127,7 +128,11 @@ function renderQuestion() {
       if (q.type === "multi") {
         const picked = new Set(answers[q.id] || []);
         if (picked.has(text)) picked.delete(text);
-        else picked.add(text);
+        else if (q.max && picked.size >= q.max) {
+          $("q-error").textContent = `Pick up to ${q.max}. Tap one you picked to swap it out.`;
+          $("q-error").hidden = false;
+          return;
+        } else picked.add(text);
         answers[q.id] = optionsFor(data, q).filter((o) => picked.has(o));
         paint(picked.has(text));
         $("q-error").hidden = true;

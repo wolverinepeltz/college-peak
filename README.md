@@ -80,14 +80,14 @@ https://<your-username>.github.io/college-peak/priorities.html?s=masters-priorit
 It uses the same access-code gate, and a link can carry the code with `&code=`. Its fields are `title`, `brand`, `intro`, `advisorEmail`, `accessCodeHash`, `ratingScale` and `questions`. Each question has an `id`, a `title`, a `prompt` and a `type`:
 
 - `single`: pick one of its `options`. The page moves on as soon as one is picked.
-- `multi`: pick any number of its `options`, then press Next.
+- `multi`: pick any number of its `options`, or up to `max` if the question has one, then press Next. A question with `"columns": 3` shows its answers in three columns on wider screens, for long lists of short answers.
 - `rate`: pick one level from `ratingScale`, such as Not important, Somewhat important or Very important.
 
 `npm test` checks every file in `docs/priorities/`. There's no set-code script for these files yet, so copy the `accessCodeHash` from a survey file that uses the same code.
 
 Pages in this repo:
 
-- `masters-priorities`: 10 questions on what matters in a master's program. It uses the same access code as `biotech-masters`.
+- `masters-priorities`: 11 questions on what matters in a master's program. It uses the same access code as `biotech-masters`.
 
 ## Access codes
 
