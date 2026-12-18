@@ -60,3 +60,18 @@ button, .button { font: inherit; cursor: pointer; border-radius: 8px; padding: 1
 .choice.option { min-height: 0; align-items: center; }
 .tag.check { background: #fff; color: var(--accent); border: 2px solid var(--accent); }
 .choice.option[aria-pressed="true"] .tag.check { background: var(--accent); color: #fff; }
+
+/* Priorities page: about 15% smaller text and tighter spacing, so a question fits without scrolling */
+.compact .wrap { padding-top: 16px; padding-bottom: 32px; }
+.compact h1 { margin: 2px 0 12px; font-size: clamp(1.45rem, 2.2vw, 2rem); }
+.compact h2 { margin: 4px 0 4px; font-size: clamp(1.2rem, 1.9vw, 1.7rem); }
+.compact .intro { font-size: clamp(0.95rem, 1.3vw, 1.1rem); line-height: 1.4; }
+.compact .card { padding: 18px 20px; }
+.compact .prompt { font-size: clamp(1.05rem, 1.6vw, 1.35rem); margin: 0 0 12px; }
+.compact .options { gap: 8px; }
+.compact .choice { padding: 12px 16px; font-size: clamp(0.95rem, 1.45vw, 1.25rem); line-height: 1.35; }
+.compact .tag { width: 30px; height: 30px; }
+.compact .muted { font-size: 0.95rem; }
+.compact .progress { margin: 4px 0; }
+.compact .actions { margin-top: 4px; }
+.compact .link { margin-top: 4px; }
